@@ -1,0 +1,98 @@
+[
+  {
+    "control_id": "DORA-Art.6",
+    "framework_id": "DORA",
+    "category": "ICT Risk Management",
+    "title": "ICT Risk Management Framework",
+    "description": "Financial entities shall have a sound, comprehensive and well-documented ICT risk management framework as part of their overall risk management system.",
+    "guidance": "Documented digital resilience strategy, executive management accountability, annual framework review."
+  },
+  {
+    "control_id": "DORA-Art.8",
+    "framework_id": "DORA",
+    "category": "ICT Risk Management",
+    "title": "Identification of ICT Assets & Critical Functions",
+    "description": "Financial entities shall identify, classify and adequately document all ICT supported business functions, the information assets and the ICT assets supporting those functions.",
+    "guidance": "Criticality mapping, dependency maps between ICT assets and critical financial services."
+  },
+  {
+    "control_id": "DORA-Art.9",
+    "framework_id": "DORA",
+    "category": "ICT Risk Management",
+    "title": "Protection and Prevention Measures",
+    "description": "Financial entities shall continuously monitor and control the security and functioning of ICT systems and tools and shall deploy ICT security policies, mechanisms, and protocols to protect data in transit and at rest.",
+    "guidance": "Strong cryptographic mechanisms, network segmentation, robust access controls and identity management."
+  },
+  {
+    "control_id": "DORA-Art.10",
+    "framework_id": "DORA",
+    "category": "ICT Risk Management",
+    "title": "Detection of Anomalous Activities",
+    "description": "Financial entities shall have in place mechanisms to promptly detect anomalous activities, including ICT network performance issues and ICT-related incidents, and to identify potential material single points of failure.",
+    "guidance": "Continuous automated monitoring, alert thresholds, SOC capabilities, anomaly detection."
+  },
+  {
+    "control_id": "DORA-Art.11",
+    "framework_id": "DORA",
+    "category": "ICT Risk Management",
+    "title": "ICT Business Continuity Policy",
+    "description": "Financial entities shall put in place a sound and comprehensive ICT business continuity policy as an integral part of their operational business continuity management.",
+    "guidance": "ICT business impact analysis, defined RTO/RPO for critical services, redundancy architectures."
+  },
+  {
+    "control_id": "DORA-Art.12",
+    "framework_id": "DORA",
+    "category": "ICT Risk Management",
+    "title": "Backup Policies and Recovery Procedures",
+    "description": "For the purpose of ensuring the restoration of ICT systems and data with minimum downtime and limited disruption, financial entities shall design and maintain backup policies and procedures.",
+    "guidance": "Immutable backup copies, segregated storage, regular restoration testing."
+  },
+  {
+    "control_id": "DORA-Art.17",
+    "framework_id": "DORA",
+    "category": "Incident Reporting",
+    "title": "ICT-Related Incident Management Process",
+    "description": "Financial entities shall define, establish and implement an ICT-related incident management process to detect, manage and notify ICT-related incidents.",
+    "guidance": "Early warning indicators, severity assessment criteria, formal escalation procedures."
+  },
+  {
+    "control_id": "DORA-Art.19",
+    "framework_id": "DORA",
+    "category": "Incident Reporting",
+    "title": "Reporting of Major ICT Incidents",
+    "description": "Financial entities shall report major ICT-related incidents to the relevant competent authority within strict regulatory timelines.",
+    "guidance": "Initial notification within 4 hours of classification, intermediate report within 72 hours, final root-cause report within 1 month."
+  },
+  {
+    "control_id": "DORA-Art.24",
+    "framework_id": "DORA",
+    "category": "Resilience Testing",
+    "title": "General Requirements for Digital Operational Resilience Testing",
+    "description": "Financial entities shall establish, maintain and review a sound and comprehensive digital operational resilience testing programme as an integral part of the ICT risk-management framework.",
+    "guidance": "Vulnerability assessments, software scanning, network security assessments, scenario-based testing."
+  },
+  {
+    "control_id": "DORA-Art.26",
+    "framework_id": "DORA",
+    "category": "Resilience Testing",
+    "title": "Threat-Led Penetration Testing (TLPT)",
+    "description": "Financial entities identified as significant or critical shall carry out advanced threat-led penetration testing at least every 3 years based on TIBER-EU methodologies.",
+    "guidance": "Red-teaming, live production environment simulation, third-party provider inclusion."
+  },
+  {
+    "control_id": "DORA-Art.28",
+    "framework_id": "DORA",
+    "category": "Third-Party Risk",
+    "title": "ICT Third-Party Risk Principles",
+    "description": "Financial entities shall manage ICT third-party risk as an integral component of ICT risk within their ICT risk management framework.",
+    "guidance": "Register of information on all third-party arrangements, concentration risk assessment, exit strategies."
+  },
+  {
+    "control_id": "DORA-Art.30",
+    "framework_id": "DORA",
+    "category": "Third-Party Risk",
+    "title": "Key Contractual Provisions for ICT Services",
+    "description": "Contracts for ICT services supporting critical or important functions shall include mandatory provisions on security standards, audit rights, and termination assistance.",
+    "guidance": "Unrestricted inspection and audit rights, guaranteed recovery time objectives, mandatory incident cooperation."
+  }
+]
