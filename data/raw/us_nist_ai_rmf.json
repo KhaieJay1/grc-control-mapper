@@ -1,0 +1,66 @@
+[
+  {
+    "control_id": "NIST-AI-GOV-1",
+    "framework_id": "US_NIST_AI_RMF",
+    "category": "GOVERN",
+    "title": "GOVERN 1: Legal, Regulatory & AI Acceptable Use Policies",
+    "description": "Establish organizational policies, roles, and acceptable-use rules aligning AI development and workplace LLM usage with legal, privacy, and compliance obligations.",
+    "guidance": "Board-approved AI Acceptable Use Policy and RACI matrix assigning AI risk accountability."
+  },
+  {
+    "control_id": "NIST-AI-GOV-6",
+    "framework_id": "US_NIST_AI_RMF",
+    "category": "GOVERN",
+    "title": "GOVERN 6: Third-Party AI Vendor & Model Supply Chain Risks",
+    "description": "Manage risks arising from third-party foundation models, LLM APIs, SaaS AI plugins, and data vendors through procurement due diligence and contingency planning.",
+    "guidance": "AI vendor security questionnaire, zero-retention API confirmations, and third-party model fallback plan."
+  },
+  {
+    "control_id": "NIST-AI-MAN-1",
+    "framework_id": "US_NIST_AI_RMF",
+    "category": "MANAGE",
+    "title": "MANAGE 1: Prioritized AI Risk Treatment & Human-in-the-Loop",
+    "description": "Prioritize, fund, and execute risk treatments aligned with impact severity, enforcing human review checkpoints where AI errors carry high harm.",
+    "guidance": "AI Risk Treatment Plan tied to remediation SLAs and verified human-in-the-loop sign-off workflows."
+  },
+  {
+    "control_id": "NIST-AI-MAN-4",
+    "framework_id": "US_NIST_AI_RMF",
+    "category": "MANAGE",
+    "title": "MANAGE 4: Post-Deployment AI Incident Response & Decommissioning",
+    "description": "Maintain tested procedures to isolate misbehaving AI models, revoke compromised API keys, notify affected parties, and roll back unsafe versions rapidly.",
+    "guidance": "AI Incident Response addendum, model rollback SOP, and credential revocation drill records."
+  },
+  {
+    "control_id": "NIST-AI-MAP-1",
+    "framework_id": "US_NIST_AI_RMF",
+    "category": "MAP",
+    "title": "MAP 1: AI Intended Context, Inventory & Shadow AI Discovery",
+    "description": "Document intended purpose, deployment context, impacted stakeholders, and uncover unauthorized Shadow AI tools across engineering and business teams.",
+    "guidance": "Enterprise AI inventory plus browser/DNS telemetry audit identifying approved vs. unapproved LLM endpoints."
+  },
+  {
+    "control_id": "NIST-AI-MAP-3",
+    "framework_id": "US_NIST_AI_RMF",
+    "category": "MAP",
+    "title": "MAP 3: AI Benefits, Risks & Negative Impact Assessment",
+    "description": "Evaluate potential harms, false positives, PII leakage, and downstream user impacts before deploying AI into financial, healthcare, or customer-facing decisions.",
+    "guidance": "Completed AI Impact Assessment documenting likelihood/severity of privacy, fairness, and safety failures."
+  },
+  {
+    "control_id": "NIST-AI-MEA-2",
+    "framework_id": "US_NIST_AI_RMF",
+    "category": "MEASURE",
+    "title": "MEASURE 2: AI Red-Teaming, Bias, Hallucination & Privacy Evaluation",
+    "description": "Test AI systems quantitatively and qualitatively for fairness, hallucination rate, PII memorization/leakage, and compliance prior to production launch.",
+    "guidance": "Pre-release AI red-teaming summary, benchmark scores, and bias/privacy test artifacts."
+  },
+  {
+    "control_id": "NIST-AI-MEA-3",
+    "framework_id": "US_NIST_AI_RMF",
+    "category": "MEASURE",
+    "title": "MEASURE 3: Continuous Drift, Prompt Injection & Risk Monitoring",
+    "description": "Continuously track model accuracy drift, anomalous prompt patterns, jailbreak attempts, and external GenAI safety issues across production operations.",
+    "guidance": "Automated LLM guardrail telemetry dashboard, alert thresholds, and monthly drift review logs."
+  }
+]

@@ -3,11 +3,11 @@
 [![Python 3.13+](https://img.shields.io/badge/python-3.13+-blue.svg)](https://www.python.org/downloads/)
 [![Tests](https://img.shields.io/badge/pytest-22%20passed%20(100%25)-brightgreen.svg)]()
 [![Privacy](https://img.shields.io/badge/privacy-100%25%20local%20%2F%20air--gapped-success.svg)]()
-[![Frameworks](https://img.shields.io/badge/frameworks-ISO27001%20%7C%20NIST%20CSF%202.0%20%7C%20SOC%202%20%7C%20DORA-orange.svg)]()
+[![Frameworks](https://img.shields.io/badge/frameworks-13%20EU%20%7C%20US%20%7C%20Canada%20%7C%20Global-orange.svg)]()
 
 An enterprise-grade Governance, Risk, and Compliance (GRC) intelligence engine that automates cross-framework control harmonization, lexical search, and local RAG-powered policy gap assessments. 
 
-Designed for GRC Engineers, Lead Auditors, and Information Security teams who manage compliance across overlapping regulatory standards (**ISO/IEC 27001:2022**, **NIST CSF 2.0**, **SOC 2 Type II**, and **EU DORA**) without leaking proprietary policies to third-party cloud LLMs.
+Designed for GRC Engineers, Lead Auditors, and Information Security teams who manage compliance across 13 overlapping regulatory standards (**ISO/IEC 27001:2022**, **NIST CSF 2.0**, **SOC 2 Type II**, **EU DORA**, **EU AI Act**, **GDPR**, **EU NIS 2**, **HIPAA**, **PCI DSS v4.0.1**, **US CCPA/CPRA**, **NIST AI RMF**, **Canada PIPEDA / OSFI B-13**, and **Quebec Law 25 / OSFI E-23**) without leaking proprietary policies to third-party cloud LLMs.
 
 ---
 
@@ -26,12 +26,12 @@ Enterprise compliance teams waste hundreds of hours manually cross-referencing c
 
 ```mermaid
 flowchart TD
-    subgraph Ingestion ["Authoritative Standards (Raw JSON)"]
-        F1["ISO/IEC 27001:2022<br/>(24 Annex A Controls)"]
-        F2["NIST CSF 2.0<br/>(18 Core Subcategories)"]
-        F3["SOC 2 Type II<br/>(17 Trust Criteria)"]
-        F4["EU DORA 2022/2554<br/>(12 Resiliency Articles)"]
-        CW["44 Bidirectional Crosswalks<br/>(Confidence & Rationales)"]
+    subgraph Ingestion ["Authoritative Standards (13 Raw JSON Files)"]
+        F1["Core Security (ISO 27001, NIST CSF 2.0, SOC 2, PCI DSS)<br/>(67 Controls)"]
+        F2["EU Regulations (DORA, EU AI Act, GDPR, NIS 2)<br/>(44 Controls)"]
+        F3["US Standards (HIPAA, CCPA/CPRA, NIST AI RMF)<br/>(29 Controls)"]
+        F4["Canada Standards (PIPEDA/OSFI B-13, Law 25/OSFI E-23)<br/>(14 Controls)"]
+        CW["155 Bidirectional Crosswalks<br/>(Confidence & Rationales)"]
     end
 
     subgraph Core ["Local GRC Knowledge Engine"]
@@ -80,18 +80,28 @@ The relational database (`grc_knowledge_base.db`) is pre-seeded with authoritati
 
 | Metric | Count | Details |
 |---|---|---|
-| **Supported Frameworks** | **4** | ISO 27001:2022, NIST CSF 2.0, SOC 2 TSC (2022), EU DORA |
-| **Total Curated Controls** | **71** | High-impact controls spanning Governance, Access, Crypto, Incident Response, & Resilience |
-| **Cross-Framework Mappings** | **44** | Bidirectional relationships with confidence scores and audit rationales |
-| **Exact Equivalents** | **17** | 1:1 control parity (confidence 0.90 – 1.00) |
-| **Subsumptive Relationships** | **15** | Broad controls covering specific mandates (confidence 0.80 – 0.90) |
-| **Partial Overlaps** | **12** | Complementary controls with overlapping domain scopes (confidence 0.65 – 0.80) |
+| **Supported Frameworks** | **13** | ISO 27001:2022, NIST CSF 2.0, SOC 2 TSC, HIPAA, EU DORA, EU AI Act, GDPR, Quebec Law 25 / OSFI E-23, EU NIS 2, PCI DSS v4.0.1, US CCPA/CPRA, NIST AI RMF, Canada PIPEDA / OSFI B-13 |
+| **Total Curated Controls** | **154** | High-impact controls spanning Governance, Access, Crypto, AI Oversight, Privacy, Incident Response, & Resilience |
+| **Cross-Framework Mappings** | **155** | Bidirectional relationships with confidence scores and audit rationales |
+| **Exact Equivalents** | **109** | 1:1 control parity across frameworks |
+| **Strong Overlaps** | **32** | High-alignment controls sharing core technical or governance requirements |
+| **Partial Overlaps** | **8** | Complementary controls with overlapping domain scopes |
+| **Subsumptive Relationships** | **6** | Broad controls covering specific mandates |
 
 ### Controls per Framework
-- **ISO/IEC 27001:2022:** 24 controls (Organizational, People, Physical, Technological)
-- **NIST CSF 2.0:** 18 controls (Govern, Identify, Protect, Detect, Respond, Recover)
-- **SOC 2 Type II (TSC 2022):** 17 controls (Common Criteria CC1–CC9, Availability, Confidentiality)
-- **EU DORA (Regulation 2022/2554):** 12 controls (ICT Risk Management, Incident Reporting, Resilience Testing, Third-Party Risk)
+- **ISO/IEC 27001:2022 (`ISO27001`):** 24 controls
+- **NIST CSF 2.0 (`NIST_CSF_V2`):** 18 controls
+- **SOC 2 Type II (`SOC2_TSC`):** 17 controls
+- **HIPAA Security Rule (`HIPAA`):** 13 controls
+- **EU DORA (`DORA`):** 12 controls
+- **EU AI Act (`EU_AI_ACT`):** 12 controls
+- **EU GDPR (`GDPR`):** 12 controls
+- **Quebec Law 25 / OSFI E-23 (`CANADA_LAW25_AI`):** 8 controls
+- **EU NIS 2 (`EU_NIS2`):** 8 controls
+- **PCI DSS v4.0.1 (`PCI_DSS_V4`):** 8 controls
+- **US CCPA / CPRA (`US_CCPA_CPRA`):** 8 controls
+- **NIST AI RMF (`US_NIST_AI_RMF`):** 8 controls
+- **Canada PIPEDA / OSFI B-13 (`CANADA_PIPEDA_OSFI`):** 6 controls
 
 ---
 
@@ -107,7 +117,7 @@ Query any control from any framework to immediately discover its equivalents, su
 Given a primary control requirement, the harmonizer retrieves all associated cross-framework obligations into a consolidated compliance package, eliminating duplicative audit inquiries.
 
 ### 3. Relevance Search Engine
-Instant search across all 71 controls using tokenized, weighted search against control IDs, titles, categories, descriptions, and implementation guidance. Supports scoping by individual framework.
+Instant search across all 154 controls using tokenized, weighted search against control IDs, titles, categories, descriptions, and implementation guidance. Supports scoping by individual framework.
 
 ### 4. Dual-Mode Local Policy Gap Assessor
 Feed raw policy markdown or text into the assessor to evaluate whether internal governance satisfies regulatory controls:
@@ -140,15 +150,24 @@ python -m src.cli stats
 ```
 ```text
 === GRC CONTROL CROSS-MAPPER DATABASE METRICS ===
-Total Frameworks: 4
-Total Controls:   71
-Total Cross-Walk Mappings: 44
+Total Frameworks: 13
+Total Controls:   154
+Total Cross-Walk Mappings: 155
 
 Controls per Framework:
   - ISO27001: 24 controls
   - NIST_CSF_V2: 18 controls
   - SOC2_TSC: 17 controls
+  - HIPAA: 13 controls
   - DORA: 12 controls
+  - EU_AI_ACT: 12 controls
+  - GDPR: 12 controls
+  - CANADA_LAW25_AI: 8 controls
+  - EU_NIS2: 8 controls
+  - PCI_DSS_V4: 8 controls
+  - US_CCPA_CPRA: 8 controls
+  - US_NIST_AI_RMF: 8 controls
+  - CANADA_PIPEDA_OSFI: 6 controls
 ```
 
 #### 2. Cross-Framework Mapping Lookup
@@ -290,7 +309,7 @@ tests/test_search.py::test_search_empty_or_short_query PASSED            [100%]
 
 ## ⚖️ Scope, Analyst-Curated Subset & Limitations
 
-- **Analyst-Curated Control Subset:** The SQLite database (`grc_knowledge_base.db`) contains a focused, high-impact subset of **71 controls** across ISO/IEC 27001:2022 (24 of 93 Annex A controls), NIST CSF 2.0 (18 of 106 subcategories), SOC 2 TSC (17 criteria), and EU DORA (12 articles), along with **44 analyst-curated crosswalk mappings** (`EXACT_EQUIVALENT`, `SUBSUMES`, `PARTIAL_OVERLAP`) with subjective confidence scores (`0.82`–`0.98`).
+- **Analyst-Curated Control Subset:** The SQLite database (`grc_knowledge_base.db`) contains a focused, high-impact baseline of **154 curated controls** across **13 EU, US, Canadian, and global frameworks**, along with **155 analyst-curated crosswalk mappings** (`EXACT_EQUIVALENT`, `STRONG_OVERLAP`, `PARTIAL_OVERLAP`, `SUBSUMES`). Running `python data/seed_db.py` reproduces the full 13-framework / 154-control / 155-mapping database from `data/raw/`.
 - **Lexical Retrieval + Prompt Injection vs. Vector RAG:** The policy evaluator retrieves candidate controls from SQLite using weighted token + domain-synonym scoring (`src/search.py`) and injects them into a structured local Ollama (`llama3.2`) prompt (`src/evaluator.py`), rather than computing dense vector embeddings (`chromadb` / `FAISS`).
 - **Offline Heuristic Mode (`--offline`):** The deterministic offline evaluator uses filtered domain keyword coverage for sub-second CI/CD execution and air-gapped environments where Ollama is unavailable; for semantic policy interpretation, run with a local Ollama model enabled.
 
@@ -302,15 +321,13 @@ tests/test_search.py::test_search_empty_or_short_query PASSED            [100%]
 grc-control-mapper/
 ├── README.md                      # Executive documentation & architecture
 ├── requirements.txt               # Dependencies (pytest, tabulate, requests, pydantic)
-├── grc_knowledge_base.db          # Pre-seeded SQLite database (71 controls, 44 mappings)
+├── grc_knowledge_base.db          # Pre-seeded SQLite database (13 frameworks, 154 controls, 155 mappings)
 ├── data/
 │   ├── raw/
-│   │   ├── iso27001_2022.json     # ISO 27001 Annex A controls
-│   │   ├── nist_csf_v2.json       # NIST CSF 2.0 subcategories
-│   │   ├── soc2_tsc_2022.json     # SOC 2 Type II Trust Services Criteria
-│   │   ├── dora_eu_2022_2554.json # EU DORA ICT resiliency articles
-│   │   └── crosswalk_mappings.json# Authoritative cross-framework mappings
-│   └── seed_db.py                 # SQLite database migration & ingestion script
+│   │   ├── frameworks.json        # Authoritative manifest of all 13 frameworks
+│   │   ├── iso27001_2022.json     # ISO 27001 Annex A controls (+ 12 additional framework JSONs)
+│   │   └── crosswalk_mappings.json# Authoritative 155 cross-framework mappings
+│   └── seed_db.py                 # Reproducible SQLite seeding script (rebuilds all 13/154/155)
 ├── src/
 │   ├── models.py                  # Pydantic data schemas & enums
 │   ├── db.py                      # SQLite database access layer & queries
@@ -349,4 +366,5 @@ grc-control-mapper/
 **Kayode J. Afuvape, CCIBS**  
 *Chartered Banker (Chartered Banker Institute) | Governance, Risk & Compliance (GRC) | Financial Crime & Analytics*  
 - **GitHub:** [KhaieJay1](https://github.com/KhaieJay1)  
-- **Specializations:** ISO 27001, NIST CSF, DORA, SOC 2, AML/CTF Compliance, Regulatory Policy Automation.
+- **Research Hub:** [phrend-ai.github.io](https://phrend-ai.github.io/)  
+- **Specializations:** ISO 27001, NIST CSF, DORA, EU AI Act, GDPR, SOC 2, AML/CTF Compliance, Regulatory Policy Automation.

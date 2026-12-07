@@ -1,0 +1,98 @@
+[
+  {
+    "control_id": "EUAI-Art.10",
+    "framework_id": "EU_AI_ACT",
+    "category": "Data Governance",
+    "title": "Data Governance: Training Data Quality, Bias & PII Controls",
+    "description": "Training, validation, and testing datasets must meet quality criteria, prevent discriminatory bias, and respect PII/GDPR anonymization boundaries without unauthorized prompt ingestion.",
+    "guidance": "Dataset lineage sheets, bias/fairness evaluation metrics, and PII scrubbing / zero-data-retention API settings."
+  },
+  {
+    "control_id": "EUAI-Art.11",
+    "framework_id": "EU_AI_ACT",
+    "category": "Documentation",
+    "title": "Technical Documentation & Annex IV Evidence Pack",
+    "description": "Maintain up-to-date technical documentation before placing high-risk AI into service covering architecture, training assumptions, validation metrics, and cybersecurity.",
+    "guidance": "Model Cards, system architecture diagrams, and Annex IV technical specification repository."
+  },
+  {
+    "control_id": "EUAI-Art.12",
+    "framework_id": "EU_AI_ACT",
+    "category": "Logging & Traceability",
+    "title": "Automatic Event Logging & Lifecycle Traceability",
+    "description": "High-risk AI systems must record tamper-evident event logs automatically to support risk monitoring, post-market auditing, and incident investigation.",
+    "guidance": "Centralized immutable inference/audit log retention covering timestamps, model versions, and inputs/outputs."
+  },
+  {
+    "control_id": "EUAI-Art.13",
+    "framework_id": "EU_AI_ACT",
+    "category": "Transparency",
+    "title": "Transparency & Instructions for Deployers",
+    "description": "Provide clear instructions for use detailing AI capabilities, accuracy limits, intended purpose, human oversight requirements, and known error failure modes.",
+    "guidance": "Published AI User Guide, limitations disclosure sheet, and confidence threshold documentation."
+  },
+  {
+    "control_id": "EUAI-Art.14",
+    "framework_id": "EU_AI_ACT",
+    "category": "Human Oversight",
+    "title": "Human Oversight, Override & Kill-Switch Controls",
+    "description": "Design and operate AI workflows so qualified humans can monitor outputs, prevent automation bias, override decisions, or halt the AI system cleanly at any time.",
+    "guidance": "Human-in-the-loop (HITL) approval SOP, override permission matrix, and emergency kill-switch runbook."
+  },
+  {
+    "control_id": "EUAI-Art.15",
+    "framework_id": "EU_AI_ACT",
+    "category": "Robustness & Security",
+    "title": "AI Accuracy, Robustness & Prompt/Model Cybersecurity",
+    "description": "Ensure consistent accuracy, fault tolerance, and resilience against adversarial attacks such as prompt injection, data poisoning, and model extraction.",
+    "guidance": "Adversarial robustness test reports, prompt-injection guardrail configs, and accuracy benchmark logs."
+  },
+  {
+    "control_id": "EUAI-Art.26",
+    "framework_id": "EU_AI_ACT",
+    "category": "Deployer Duties",
+    "title": "Deployer Obligations, Shadow AI Governance & FRIA",
+    "description": "Deployers of AI tools must assign human oversight, follow instructions, keep logs for at least 6 months, block unapproved Shadow AI, and run a Fundamental Rights Impact Assessment (FRIA).",
+    "guidance": "Enterprise AI Gateway/DLP enforcement logs, approved AI whitelist, and completed FRIA / DPIA documentation."
+  },
+  {
+    "control_id": "EUAI-Art.4",
+    "framework_id": "EU_AI_ACT",
+    "category": "AI Literacy",
+    "title": "AI Literacy Training for Staff & Operators",
+    "description": "Providers and deployers must ensure employees operating or using AI systems possess sufficient AI literacy covering risks, data leakage boundaries, and proper oversight.",
+    "guidance": "Mandatory Shadow AI & AI Literacy training completion logs and signed Acceptable Use acknowledgments."
+  },
+  {
+    "control_id": "EUAI-Art.5",
+    "framework_id": "EU_AI_ACT",
+    "category": "Prohibited AI",
+    "title": "Prohibited AI Practices Screening & Ban",
+    "description": "Maintain binding governance bans against prohibited AI practices such as manipulative subliminal scoring, social scoring, untargeted facial scraping, and workplace emotion inference.",
+    "guidance": "Pre-procurement AI screening checklist and formal prohibition clause in AI Governance Policy."
+  },
+  {
+    "control_id": "EUAI-Art.50",
+    "framework_id": "EU_AI_ACT",
+    "category": "GenAI Disclosure",
+    "title": "Generative AI, Chatbot & Synthetic Content Transparency Disclosure",
+    "description": "Inform natural persons when they interact directly with AI chatbots or view AI-generated text, audio, image, or deepfake synthetic content.",
+    "guidance": "UI chatbot AI disclosure banners and synthetic output watermarking/labeling verification."
+  },
+  {
+    "control_id": "EUAI-Art.6",
+    "framework_id": "EU_AI_ACT",
+    "category": "Risk Classification",
+    "title": "High-Risk AI System Classification & Annex III Inventory",
+    "description": "Classify every internal and vendor AI system against EU AI Act Annex I and Annex III categories (credit scoring, biometrics, hiring, health, critical infrastructure).",
+    "guidance": "Central AI System Registry recording owner, use case, vendor/model version, and EU AI Act risk tier."
+  },
+  {
+    "control_id": "EUAI-Art.9",
+    "framework_id": "EU_AI_ACT",
+    "category": "Risk Management",
+    "title": "Continuous AI Risk Management System",
+    "description": "Establish a documented lifecycle AI risk management system identifying known and foreseeable hazards, testing mitigations, and monitoring residual AI risks continuously.",
+    "guidance": "AI Risk Register entries covering hallucination, bias, data leakage, and residual risk sign-off."
+  }
+]

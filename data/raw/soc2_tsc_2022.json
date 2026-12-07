@@ -1,5 +1,21 @@
 [
   {
+    "control_id": "SOC2-A1.2",
+    "framework_id": "SOC2_TSC",
+    "category": "Availability",
+    "title": "Disaster Recovery & Data Backup",
+    "description": "The entity authorizes, designs, develops or acquires, configures, documents, tests, approves, and implements recovery policies, procedures, and backup mechanisms to meet availability objectives.",
+    "guidance": "Automated encrypted backups, annual disaster recovery tabletop/failover test, documented RTO/RPO."
+  },
+  {
+    "control_id": "SOC2-C1.1",
+    "framework_id": "SOC2_TSC",
+    "category": "Confidentiality",
+    "title": "Confidential Data Classification & Handling",
+    "description": "The entity identifies and maintains confidential information to meet the entity's objectives related to confidentiality.",
+    "guidance": "Data classification policy, sensitive data tagging, cryptographic encryption at rest."
+  },
+  {
     "control_id": "SOC2-CC1.1",
     "framework_id": "SOC2_TSC",
     "category": "Control Environment",
@@ -118,21 +134,5 @@
     "title": "Vendor & Third-Party Risk Oversight",
     "description": "The entity assesses and manages risks associated with vendors and business partners who provide products or services used in systems.",
     "guidance": "Annual vendor SOC 2 review, vendor security questionnaire triage, contractual security clauses."
-  },
-  {
-    "control_id": "SOC2-A1.2",
-    "framework_id": "SOC2_TSC",
-    "category": "Availability",
-    "title": "Disaster Recovery & Data Backup",
-    "description": "The entity authorizes, designs, develops or acquires, configures, documents, tests, approves, and implements recovery policies, procedures, and backup mechanisms to meet availability objectives.",
-    "guidance": "Automated encrypted backups, annual disaster recovery tabletop/failover test, documented RTO/RPO."
-  },
-  {
-    "control_id": "SOC2-C1.1",
-    "framework_id": "SOC2_TSC",
-    "category": "Confidentiality",
-    "title": "Confidential Data Classification & Handling",
-    "description": "The entity identifies and maintains confidential information to meet the entity's objectives related to confidentiality.",
-    "guidance": "Data classification policy, sensitive data tagging, cryptographic encryption at rest."
   }
 ]

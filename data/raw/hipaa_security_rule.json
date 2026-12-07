@@ -1,0 +1,106 @@
+[
+  {
+    "control_id": "HIPAA-164.308(a)(1)",
+    "framework_id": "HIPAA",
+    "category": "Administrative Safeguards",
+    "title": "Security Management Process & Risk Analysis",
+    "description": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of ePHI, and implement security measures sufficient to reduce risks to a reasonable and appropriate level.",
+    "guidance": "Annual ePHI Risk Register, Likelihood x Impact scoring, and Risk Treatment Plan."
+  },
+  {
+    "control_id": "HIPAA-164.308(a)(3)",
+    "framework_id": "HIPAA",
+    "category": "Administrative Safeguards",
+    "title": "Workforce Security & Termination Procedures",
+    "description": "Implement procedures for the authorization and supervision of workforce members who work with ePHI, and procedures for terminating access to ePHI immediately when employment ends (Nightingale Case).",
+    "guidance": "Same-day offboarding checklist, immediate revocation of SSO/VPN/EHR tokens."
+  },
+  {
+    "control_id": "HIPAA-164.308(a)(4)",
+    "framework_id": "HIPAA",
+    "category": "Administrative Safeguards",
+    "title": "Information Access Management (Least Privilege)",
+    "description": "Implement policies and procedures for authorizing access to ePHI consistent with the minimum necessary rule and role-based access control (RBAC).",
+    "guidance": "Quarterly access reviews, RBAC matrix for clinical and billing roles."
+  },
+  {
+    "control_id": "HIPAA-164.308(a)(5)",
+    "framework_id": "HIPAA",
+    "category": "Administrative Safeguards",
+    "title": "Security Awareness, Phishing Training & Password Management",
+    "description": "Implement a security awareness and training program for all workforce members including login monitoring and procedures for creating, changing, and safeguarding passwords and MFA.",
+    "guidance": "Mandatory MFA, phishing simulation logs, annual HIPAA security training."
+  },
+  {
+    "control_id": "HIPAA-164.308(a)(6)",
+    "framework_id": "HIPAA",
+    "category": "Administrative Safeguards",
+    "title": "Security Incident Procedures & Breach Response",
+    "description": "Implement policies and procedures to address security incidents: identify, respond to suspected or known security incidents, mitigate harmful effects, and document incidents and outcomes.",
+    "guidance": "Incident Response Plan (IRP), HITECH 60-day Breach Notification workflow."
+  },
+  {
+    "control_id": "HIPAA-164.308(a)(7)",
+    "framework_id": "HIPAA",
+    "category": "Administrative Safeguards",
+    "title": "Contingency Plan, Data Backup & Disaster Recovery",
+    "description": "Establish and implement procedures to create and maintain retrievable exact copies of ePHI, disaster recovery plan, and emergency mode operation plan.",
+    "guidance": "Immutable daily encrypted backups, annual restore test log."
+  },
+  {
+    "control_id": "HIPAA-164.308(b)(1)",
+    "framework_id": "HIPAA",
+    "category": "Administrative Safeguards",
+    "title": "Business Associate Contracts (BAA) & Third-Party Risk (Novartis Case)",
+    "description": "A covered entity or business associate may permit a vendor/supplier (e.g., AWS, Microsoft, cloud SaaS) to create, receive, maintain, or transmit ePHI only after obtaining satisfactory assurances via a signed written Business Associate Agreement (BAA).",
+    "guidance": "Executed BAAs on file for all cloud/SaaS vendors + annual TPRM assessment."
+  },
+  {
+    "control_id": "HIPAA-164.310(a)(1)",
+    "framework_id": "HIPAA",
+    "category": "Physical Safeguards",
+    "title": "Facility Access Controls & Workstation Security",
+    "description": "Implement policies and procedures to limit physical access to electronic information systems and the facilities in which they are housed.",
+    "guidance": "Badge logs, visitor logs, clean-desk and screen-lock policies."
+  },
+  {
+    "control_id": "HIPAA-164.310(d)(1)",
+    "framework_id": "HIPAA",
+    "category": "Physical Safeguards",
+    "title": "Device and Media Controls (Disposal & Re-Use)",
+    "description": "Implement policies and procedures that govern the receipt and removal of hardware and electronic media that contain ePHI into and out of a facility.",
+    "guidance": "NIST 800-88 cryptographic erasure certificates, MDM remote wipe."
+  },
+  {
+    "control_id": "HIPAA-164.312(a)(1)",
+    "framework_id": "HIPAA",
+    "category": "Technical Safeguards",
+    "title": "Access Control: Unique User ID, Emergency Access & Automatic Logoff",
+    "description": "Assign a unique name/number for identifying and tracking user identity, establish emergency access procedures, and implement electronic procedures that terminate an electronic session after a predetermined time of inactivity.",
+    "guidance": "Zero shared accounts, 15-minute session timeout, MFA enforcement."
+  },
+  {
+    "control_id": "HIPAA-164.312(a)(2)(iv)",
+    "framework_id": "HIPAA",
+    "category": "Technical Safeguards",
+    "title": "Encryption and Decryption of ePHI at Rest",
+    "description": "Implement a mechanism to encrypt and decrypt electronic protected health information (ePHI) across databases, object storage, and endpoints.",
+    "guidance": "AES-256 encryption at rest (BitLocker, FileVault, AWS KMS)."
+  },
+  {
+    "control_id": "HIPAA-164.312(b)",
+    "framework_id": "HIPAA",
+    "category": "Technical Safeguards",
+    "title": "Audit Controls & Access Log Monitoring",
+    "description": "Implement hardware, software, and procedural mechanisms that record and examine activity in information systems that contain or use ePHI.",
+    "guidance": "Centralized SIEM / audit logs tracking all ePHI reads, exports, and failed logins."
+  },
+  {
+    "control_id": "HIPAA-164.312(e)(1)",
+    "framework_id": "HIPAA",
+    "category": "Technical Safeguards",
+    "title": "Transmission Security & Integrity Controls",
+    "description": "Implement technical security measures to guard against unauthorized access to ePHI that is being transmitted over an electronic communications network.",
+    "guidance": "TLS 1.3 enforced on all web/API endpoints, VPN for remote access."
+  }
+]

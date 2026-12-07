@@ -8,14 +8,6 @@
     "guidance": "Management review, distribution records, periodic review schedule, change-triggered reviews."
   },
   {
-    "control_id": "ISO-A.5.7",
-    "framework_id": "ISO27001",
-    "category": "Organizational",
-    "title": "Threat intelligence",
-    "description": "Information relating to information security threats shall be collected and analyzed to produce threat intelligence.",
-    "guidance": "Tactical, operational, and strategic threat intelligence sources, feeds, and automated alerting."
-  },
-  {
     "control_id": "ISO-A.5.15",
     "framework_id": "ISO27001",
     "category": "Organizational",
@@ -72,6 +64,14 @@
     "guidance": "RTO, RPO, high availability architectures, backup testing, resilience validation."
   },
   {
+    "control_id": "ISO-A.5.7",
+    "framework_id": "ISO27001",
+    "category": "Organizational",
+    "title": "Threat intelligence",
+    "description": "Information relating to information security threats shall be collected and analyzed to produce threat intelligence.",
+    "guidance": "Tactical, operational, and strategic threat intelligence sources, feeds, and automated alerting."
+  },
+  {
     "control_id": "ISO-A.6.1",
     "framework_id": "ISO27001",
     "category": "People",
@@ -96,46 +96,6 @@
     "guidance": "Full disk encryption (BitLocker/FileVault), EDR, auto-lock, remote wipe, patch enforcement."
   },
   {
-    "control_id": "ISO-A.8.2",
-    "framework_id": "ISO27001",
-    "category": "Technological",
-    "title": "Privileged access rights",
-    "description": "The allocation and use of privileged access rights shall be restricted and managed.",
-    "guidance": "PAM, MFA for all admin logins, just-in-time access, regular privilege recertification."
-  },
-  {
-    "control_id": "ISO-A.8.5",
-    "framework_id": "ISO27001",
-    "category": "Technological",
-    "title": "Secure authentication",
-    "description": "Secure authentication technologies and procedures shall be implemented based on information access restrictions and the topic-specific policy on access control.",
-    "guidance": "Multi-factor authentication (MFA), password complexity, certificate-based authentication."
-  },
-  {
-    "control_id": "ISO-A.8.7",
-    "framework_id": "ISO27001",
-    "category": "Technological",
-    "title": "Protection against malware",
-    "description": "Protection against malware shall be implemented and supported by appropriate user awareness.",
-    "guidance": "Real-time anti-malware, automated signature updates, heuristic scanning, endpoint isolation."
-  },
-  {
-    "control_id": "ISO-A.8.8",
-    "framework_id": "ISO27001",
-    "category": "Technological",
-    "title": "Management of technical vulnerabilities",
-    "description": "Information about technical vulnerabilities of information systems in use shall be obtained, the organization's exposure to such vulnerabilities evaluated and appropriate measures taken.",
-    "guidance": "Vulnerability scanning, patch management SLAs, CVSS severity scoring, zero-day mitigation."
-  },
-  {
-    "control_id": "ISO-A.8.9",
-    "framework_id": "ISO27001",
-    "category": "Technological",
-    "title": "Configuration management",
-    "description": "Configurations, including security configurations, of hardware, software, services and networks shall be established, documented, implemented, monitored and reviewed.",
-    "guidance": "CIS Benchmarks, golden images, Infrastructure-as-Code drift detection, baseline lockdowns."
-  },
-  {
     "control_id": "ISO-A.8.12",
     "framework_id": "ISO27001",
     "category": "Technological",
@@ -158,6 +118,14 @@
     "title": "Monitoring activities",
     "description": "Networks, systems and applications shall be monitored for anomalous behavior and appropriate actions taken to evaluate potential information security incidents.",
     "guidance": "SOC operations, UEBA, automated anomaly alerting, baseline threshold detection."
+  },
+  {
+    "control_id": "ISO-A.8.2",
+    "framework_id": "ISO27001",
+    "category": "Technological",
+    "title": "Privileged access rights",
+    "description": "The allocation and use of privileged access rights shall be restricted and managed.",
+    "guidance": "PAM, MFA for all admin logins, just-in-time access, regular privilege recertification."
   },
   {
     "control_id": "ISO-A.8.20",
@@ -190,5 +158,37 @@
     "title": "Change management",
     "description": "Changes to information processing facilities and information systems shall be subject to change management procedures.",
     "guidance": "Change Advisory Board (CAB), peer reviews, automated regression testing, rollback plans."
+  },
+  {
+    "control_id": "ISO-A.8.5",
+    "framework_id": "ISO27001",
+    "category": "Technological",
+    "title": "Secure authentication",
+    "description": "Secure authentication technologies and procedures shall be implemented based on information access restrictions and the topic-specific policy on access control.",
+    "guidance": "Multi-factor authentication (MFA), password complexity, certificate-based authentication."
+  },
+  {
+    "control_id": "ISO-A.8.7",
+    "framework_id": "ISO27001",
+    "category": "Technological",
+    "title": "Protection against malware",
+    "description": "Protection against malware shall be implemented and supported by appropriate user awareness.",
+    "guidance": "Real-time anti-malware, automated signature updates, heuristic scanning, endpoint isolation."
+  },
+  {
+    "control_id": "ISO-A.8.8",
+    "framework_id": "ISO27001",
+    "category": "Technological",
+    "title": "Management of technical vulnerabilities",
+    "description": "Information about technical vulnerabilities of information systems in use shall be obtained, the organization's exposure to such vulnerabilities evaluated and appropriate measures taken.",
+    "guidance": "Vulnerability scanning, patch management SLAs, CVSS severity scoring, zero-day mitigation."
+  },
+  {
+    "control_id": "ISO-A.8.9",
+    "framework_id": "ISO27001",
+    "category": "Technological",
+    "title": "Configuration management",
+    "description": "Configurations, including security configurations, of hardware, software, services and networks shall be established, documented, implemented, monitored and reviewed.",
+    "guidance": "CIS Benchmarks, golden images, Infrastructure-as-Code drift detection, baseline lockdowns."
   }
 ]

@@ -1,0 +1,66 @@
+[
+  {
+    "control_id": "CCPA-1798.100",
+    "framework_id": "US_CCPA_CPRA",
+    "category": "Notice & Minimization",
+    "title": "Notice at Collection, Data Minimization & Retention Limits",
+    "description": "Inform consumers at or before collection about personal information categories and purposes, collecting and retaining only data reasonably necessary and proportionate.",
+    "guidance": "Updated US Privacy Notice with retention periods per category and annual data purge verification."
+  },
+  {
+    "control_id": "CCPA-1798.105",
+    "framework_id": "US_CCPA_CPRA",
+    "category": "Consumer Deletion",
+    "title": "Consumer Right to Delete & Downstream Erasure",
+    "description": "Verify and fulfill consumer deletion requests within 45 days and flow deletion instructions down to all service providers, contractors, and third parties.",
+    "guidance": "Privacy rights request tracker showing <=45-day SLA compliance and vendor deletion confirmation logs."
+  },
+  {
+    "control_id": "CCPA-1798.106",
+    "framework_id": "US_CCPA_CPRA",
+    "category": "Access & Correction",
+    "title": "Consumer Right to Know, Access & Correct Personal Information",
+    "description": "Provide consumers with verifiable access to categories/specific pieces of personal data collected or shared and correct inaccurate records promptly.",
+    "guidance": "Authenticated consumer privacy webform and identity-verification SOP with correction workflow."
+  },
+  {
+    "control_id": "CCPA-1798.120",
+    "framework_id": "US_CCPA_CPRA",
+    "category": "Opt-Out & GPC",
+    "title": "Right to Opt-Out of Sale/Sharing & Global Privacy Control (GPC)",
+    "description": "Offer a clear 'Do Not Sell or Share My Personal Information' link and automatically honor browser Global Privacy Control (GPC) opt-out preference signals.",
+    "guidance": "Working Do-Not-Sell/Share UI modal and automated test proof that GPC header disables ad/analytics trackers."
+  },
+  {
+    "control_id": "CCPA-1798.121",
+    "framework_id": "US_CCPA_CPRA",
+    "category": "Sensitive Data (SPI)",
+    "title": "Limit Use & Disclosure of Sensitive Personal Information (SPI)",
+    "description": "Restrict Sensitive Personal Information (SSN, financial accounts, health, biometrics, precise geolocation) to strictly necessary service purposes upon consumer request.",
+    "guidance": "SPI classification inventory and UI/account control enforcing 'Limit the Use of My Sensitive Personal Information'."
+  },
+  {
+    "control_id": "CCPA-1798.140",
+    "framework_id": "US_CCPA_CPRA",
+    "category": "Vendor Contracts",
+    "title": "Service Provider & Contractor Data Protection Contracts",
+    "description": "Execute written contracts prohibiting vendors from selling/sharing personal information, retaining it beyond scope, or combining datasets unlawfully.",
+    "guidance": "Signed CPRA Service Provider Addenda across all US cloud, analytics, and SaaS sub-processors."
+  },
+  {
+    "control_id": "CCPA-1798.150",
+    "framework_id": "US_CCPA_CPRA",
+    "category": "Reasonable Security",
+    "title": "Reasonable Security Procedures & Statutory Breach Liability",
+    "description": "Maintain reasonable security procedures (encryption, MFA, least-privilege IAM) appropriate to the nature of the data to prevent unencrypted PII exfiltration.",
+    "guidance": "CIS/NIST control baseline evidence, KMS encryption configs, and IAM least-privilege audit logs."
+  },
+  {
+    "control_id": "CCPA-1798.185",
+    "framework_id": "US_CCPA_CPRA",
+    "category": "Audits & ADMT",
+    "title": "Cybersecurity Audits, Risk Assessments & Automated Decision-Making (ADMT)",
+    "description": "Conduct annual cybersecurity audits and privacy risk assessments for significant-risk processing, including AI profiling and automated decision-making technology (ADMT).",
+    "guidance": "CPRA Risk Assessment report and ADMT consumer pre-use notice & opt-out controls."
+  }
+]

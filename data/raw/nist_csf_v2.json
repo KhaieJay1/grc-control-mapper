@@ -1,5 +1,21 @@
 [
   {
+    "control_id": "NIST-DE.AE-02",
+    "framework_id": "NIST_CSF_V2",
+    "category": "Detect (DE)",
+    "title": "Anomalous Activity Detection",
+    "description": "Potentially adverse events are analyzed to understand activity, magnitude, and scope.",
+    "guidance": "Automated security analytics, UEBA, threshold triggers, suspicious login detection."
+  },
+  {
+    "control_id": "NIST-DE.CM-01",
+    "framework_id": "NIST_CSF_V2",
+    "category": "Detect (DE)",
+    "title": "Continuous Network & Host Monitoring",
+    "description": "Networks and physical assets are monitored to identify potential cybersecurity events.",
+    "guidance": "EDR agents, network flow logging, centralized SIEM correlation rules."
+  },
+  {
     "control_id": "NIST-GV.OC-01",
     "framework_id": "NIST_CSF_V2",
     "category": "Govern (GV)",
@@ -88,14 +104,6 @@
     "guidance": "Enforced TLS 1.3, internal mTLS service mesh, disabling legacy SSL/TLS protocols."
   },
   {
-    "control_id": "NIST-PR.PS-01",
-    "framework_id": "NIST_CSF_V2",
-    "category": "Protect (PR)",
-    "title": "Configuration Baselines & Maintenance",
-    "description": "Configuration baselines are maintained, and changes to hardware, software, firmware, and networks are controlled.",
-    "guidance": "CIS Benchmarks, golden master images, change authorization gates, automated drift detection."
-  },
-  {
     "control_id": "NIST-PR.IR-01",
     "framework_id": "NIST_CSF_V2",
     "category": "Protect (PR)",
@@ -104,28 +112,20 @@
     "guidance": "Multi-region redundancy, automated failover, load balancing, air-gapped immutable backups."
   },
   {
-    "control_id": "NIST-DE.CM-01",
+    "control_id": "NIST-PR.PS-01",
     "framework_id": "NIST_CSF_V2",
-    "category": "Detect (DE)",
-    "title": "Continuous Network & Host Monitoring",
-    "description": "Networks and physical assets are monitored to identify potential cybersecurity events.",
-    "guidance": "EDR agents, network flow logging, centralized SIEM correlation rules."
+    "category": "Protect (PR)",
+    "title": "Configuration Baselines & Maintenance",
+    "description": "Configuration baselines are maintained, and changes to hardware, software, firmware, and networks are controlled.",
+    "guidance": "CIS Benchmarks, golden master images, change authorization gates, automated drift detection."
   },
   {
-    "control_id": "NIST-DE.AE-02",
+    "control_id": "NIST-RC.RP-01",
     "framework_id": "NIST_CSF_V2",
-    "category": "Detect (DE)",
-    "title": "Anomalous Activity Detection",
-    "description": "Potentially adverse events are analyzed to understand activity, magnitude, and scope.",
-    "guidance": "Automated security analytics, UEBA, threshold triggers, suspicious login detection."
-  },
-  {
-    "control_id": "NIST-RS.MA-01",
-    "framework_id": "NIST_CSF_V2",
-    "category": "Respond (RS)",
-    "title": "Incident Management Execution",
-    "description": "The incident response plan is executed once an incident is declared.",
-    "guidance": "CSIRT activation, containment procedures, evidence acquisition protocols."
+    "category": "Recover (RC)",
+    "title": "Recovery Plan Execution",
+    "description": "The recovery portion of the incident response plan is executed to restore affected systems and assets.",
+    "guidance": "Restoration from clean backups, integrity verification, phased service resumption."
   },
   {
     "control_id": "NIST-RS.CO-02",
@@ -136,11 +136,11 @@
     "guidance": "Regulatory reporting timelines (DORA 4-hour initial notice, GDPR 72-hour notice, SEC 4-day disclosure)."
   },
   {
-    "control_id": "NIST-RC.RP-01",
+    "control_id": "NIST-RS.MA-01",
     "framework_id": "NIST_CSF_V2",
-    "category": "Recover (RC)",
-    "title": "Recovery Plan Execution",
-    "description": "The recovery portion of the incident response plan is executed to restore affected systems and assets.",
-    "guidance": "Restoration from clean backups, integrity verification, phased service resumption."
+    "category": "Respond (RS)",
+    "title": "Incident Management Execution",
+    "description": "The incident response plan is executed once an incident is declared.",
+    "guidance": "CSIRT activation, containment procedures, evidence acquisition protocols."
   }
 ]

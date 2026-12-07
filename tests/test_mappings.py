@@ -30,7 +30,7 @@ def test_crosswalk_confidence_scores(db_path):
     for mc in cw.mapped_controls:
         assert 0.0 <= mc.confidence_score <= 1.0
         assert mc.rationale != ""
-        assert mc.mapping_type in [MappingType.EXACT_EQUIVALENT, MappingType.SUBSUMES, MappingType.PARTIAL_OVERLAP]
+        assert mc.mapping_type in [MappingType.EXACT_EQUIVALENT, MappingType.STRONG_OVERLAP, MappingType.SUBSUMES, MappingType.PARTIAL_OVERLAP]
 
 def test_crosswalk_dora_incident_reporting(db_path):
     mapper = CrossFrameworkMapper(db_path)

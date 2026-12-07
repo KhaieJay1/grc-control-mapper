@@ -1,29 +1,5 @@
 [
   {
-    "control_id": "DORA-Art.6",
-    "framework_id": "DORA",
-    "category": "ICT Risk Management",
-    "title": "ICT Risk Management Framework",
-    "description": "Financial entities shall have a sound, comprehensive and well-documented ICT risk management framework as part of their overall risk management system.",
-    "guidance": "Documented digital resilience strategy, executive management accountability, annual framework review."
-  },
-  {
-    "control_id": "DORA-Art.8",
-    "framework_id": "DORA",
-    "category": "ICT Risk Management",
-    "title": "Identification of ICT Assets & Critical Functions",
-    "description": "Financial entities shall identify, classify and adequately document all ICT supported business functions, the information assets and the ICT assets supporting those functions.",
-    "guidance": "Criticality mapping, dependency maps between ICT assets and critical financial services."
-  },
-  {
-    "control_id": "DORA-Art.9",
-    "framework_id": "DORA",
-    "category": "ICT Risk Management",
-    "title": "Protection and Prevention Measures",
-    "description": "Financial entities shall continuously monitor and control the security and functioning of ICT systems and tools and shall deploy ICT security policies, mechanisms, and protocols to protect data in transit and at rest.",
-    "guidance": "Strong cryptographic mechanisms, network segmentation, robust access controls and identity management."
-  },
-  {
     "control_id": "DORA-Art.10",
     "framework_id": "DORA",
     "category": "ICT Risk Management",
@@ -94,5 +70,29 @@
     "title": "Key Contractual Provisions for ICT Services",
     "description": "Contracts for ICT services supporting critical or important functions shall include mandatory provisions on security standards, audit rights, and termination assistance.",
     "guidance": "Unrestricted inspection and audit rights, guaranteed recovery time objectives, mandatory incident cooperation."
+  },
+  {
+    "control_id": "DORA-Art.6",
+    "framework_id": "DORA",
+    "category": "ICT Risk Management",
+    "title": "ICT Risk Management Framework",
+    "description": "Financial entities shall have a sound, comprehensive and well-documented ICT risk management framework as part of their overall risk management system.",
+    "guidance": "Documented digital resilience strategy, executive management accountability, annual framework review."
+  },
+  {
+    "control_id": "DORA-Art.8",
+    "framework_id": "DORA",
+    "category": "ICT Risk Management",
+    "title": "Identification of ICT Assets & Critical Functions",
+    "description": "Financial entities shall identify, classify and adequately document all ICT supported business functions, the information assets and the ICT assets supporting those functions.",
+    "guidance": "Criticality mapping, dependency maps between ICT assets and critical financial services."
+  },
+  {
+    "control_id": "DORA-Art.9",
+    "framework_id": "DORA",
+    "category": "ICT Risk Management",
+    "title": "Protection and Prevention Measures",
+    "description": "Financial entities shall continuously monitor and control the security and functioning of ICT systems and tools and shall deploy ICT security policies, mechanisms, and protocols to protect data in transit and at rest.",
+    "guidance": "Strong cryptographic mechanisms, network segmentation, robust access controls and identity management."
   }
 ]

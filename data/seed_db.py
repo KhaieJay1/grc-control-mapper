@@ -10,56 +10,35 @@ from src.models import Framework, Control, ControlMapping, MappingType
 
 DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "raw")
 
-FRAMEWORKS_DEF = [
-    Framework(
-        framework_id="ISO27001",
-        name="ISO/IEC 27001:2022",
-        version="2022",
-        description="International standard for Information Security Management Systems (ISMS) Annex A security controls.",
-        authority="International Organization for Standardization (ISO) / IEC"
-    ),
-    Framework(
-        framework_id="NIST_CSF_V2",
-        name="NIST Cybersecurity Framework 2.0",
-        version="2.0",
-        description="National Institute of Standards and Technology Cybersecurity Framework across 6 core functions.",
-        authority="NIST (U.S. Department of Commerce)"
-    ),
-    Framework(
-        framework_id="SOC2_TSC",
-        name="AICPA SOC 2 Type II Trust Services Criteria",
-        version="2022",
-        description="AICPA criteria for evaluating internal controls related to Security, Availability, and Confidentiality.",
-        authority="American Institute of Certified Public Accountants (AICPA)"
-    ),
-    Framework(
-        framework_id="DORA",
-        name="Digital Operational Resilience Act (EU 2022/2554)",
-        version="2022/2554",
-        description="European Union regulation on digital operational resilience for the financial sector.",
-        authority="European Parliament and Council of the European Union"
-    )
-]
+
+def load_frameworks_manifest():
+    manifest_path = os.path.join(DATA_DIR, "frameworks.json")
+    with open(manifest_path, "r", encoding="utf-8") as f:
+        return json.load(f)
+
 
 def seed(db_path: str = DEFAULT_DB_PATH):
     print(f"Initializing database at: {db_path}")
     init_db(db_path)
-    
+
+    manifest = load_frameworks_manifest()
+
     # 1. Insert Frameworks
-    for fw in FRAMEWORKS_DEF:
+    for item in manifest:
+        fw = Framework(
+            framework_id=item["framework_id"],
+            name=item["name"],
+            version=item["version"],
+            description=item["description"],
+            authority=item["authority"],
+        )
         insert_framework(fw, db_path)
-    print(f"Seeded {len(FRAMEWORKS_DEF)} frameworks.")
+    print(f"Seeded {len(manifest)} frameworks.")
 
     # 2. Insert Controls from JSON files
-    control_files = [
-        "iso27001_2022.json",
-        "nist_csf_v2.json",
-        "soc2_tsc_2022.json",
-        "dora_eu_2022_2554.json"
-    ]
-    
     total_ctrls = 0
-    for cf in control_files:
+    for item in manifest:
+        cf = item["controls_file"]
         fp = os.path.join(DATA_DIR, cf)
         if not os.path.exists(fp):
             print(f"Warning: file {fp} does not exist.")
@@ -71,7 +50,7 @@ def seed(db_path: str = DEFAULT_DB_PATH):
                 insert_control(c, db_path)
                 total_ctrls += 1
 
-    print(f"Seeded {total_ctrls} controls across all 4 frameworks.")
+    print(f"Seeded {total_ctrls} controls across all {len(manifest)} frameworks.")
 
     # 3. Insert Mappings
     mappings_file = os.path.join(DATA_DIR, "crosswalk_mappings.json")
@@ -84,7 +63,7 @@ def seed(db_path: str = DEFAULT_DB_PATH):
                     target_control_id=m["target_control_id"],
                     mapping_type=MappingType(m["mapping_type"]),
                     rationale=m["rationale"],
-                    confidence_score=m["confidence_score"]
+                    confidence_score=m["confidence_score"],
                 )
                 insert_mapping(cm, db_path)
         print(f"Seeded {len(map_items)} cross-framework mappings.")
@@ -96,6 +75,7 @@ def seed(db_path: str = DEFAULT_DB_PATH):
     print(f"Total Mappings: {stats['total_mappings']}")
     print("Controls per Framework:", stats['controls_per_framework'])
     print("Mappings per Type:", stats['mappings_per_type'])
+
 
 if __name__ == "__main__":
     seed()

@@ -1,6 +1,6 @@
 from typing import List, Optional, Dict, Any, Set
 from .models import Control, MappedControlDetail, ControlWithCrosswalk, MappingType
-from .db import get_control_by_id, get_bidirectional_mappings, DEFAULT_DB_PATH
+from .db import get_control_by_id, get_bidirectional_mappings, get_all_frameworks, DEFAULT_DB_PATH
 
 class CrossFrameworkMapper:
     def __init__(self, db_path: str = DEFAULT_DB_PATH):
@@ -45,21 +45,20 @@ class CrossFrameworkMapper:
         harmonizes them into complete coverage clusters grouped by target framework.
         """
         coverage: Dict[str, Dict[str, Control]] = {
-            "ISO27001": {},
-            "NIST_CSF_V2": {},
-            "SOC2_TSC": {},
-            "DORA": {}
+            fw.framework_id: {} for fw in get_all_frameworks(self.db_path)
         }
+        for default_fw in ("ISO27001", "NIST_CSF_V2", "SOC2_TSC", "DORA"):
+            coverage.setdefault(default_fw, {})
 
         for cid in control_ids:
             primary = get_control_by_id(cid, self.db_path)
             if primary:
-                coverage[primary.framework_id][primary.control_id] = primary
+                coverage.setdefault(primary.framework_id, {})[primary.control_id] = primary
 
             cw = self.get_crosswalk(cid)
             if cw:
                 for mc in cw.mapped_controls:
                     ctrl = mc.control
-                    coverage[ctrl.framework_id][ctrl.control_id] = ctrl
+                    coverage.setdefault(ctrl.framework_id, {})[ctrl.control_id] = ctrl
 
         return {fw: list(ctrls.values()) for fw, ctrls in coverage.items()}

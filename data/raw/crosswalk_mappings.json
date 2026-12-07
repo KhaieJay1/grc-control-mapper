@@ -306,5 +306,782 @@
     "mapping_type": "PARTIAL_OVERLAP",
     "rationale": "Both govern tone-at-the-top, compliance oversight, and ethical business conduct.",
     "confidence_score": 0.9
+  },
+  {
+    "source_control_id": "HIPAA-164.308(a)(1)",
+    "target_control_id": "ISO-A.5.1",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "Both mandate executive risk management governance and documented security policies.",
+    "confidence_score": 0.94
+  },
+  {
+    "source_control_id": "HIPAA-164.308(a)(3)",
+    "target_control_id": "ISO-A.5.15",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "Both require timely revocation of access rights upon employment termination (offboarding).",
+    "confidence_score": 0.98
+  },
+  {
+    "source_control_id": "HIPAA-164.308(a)(4)",
+    "target_control_id": "ISO-A.5.15",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "Minimum necessary ePHI access maps directly to ISO least-privilege access control.",
+    "confidence_score": 0.97
+  },
+  {
+    "source_control_id": "HIPAA-164.308(a)(4)",
+    "target_control_id": "SOC2-CC6.1",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "Logical access restrictions over ePHI satisfy SOC 2 CC6.1 access control criteria.",
+    "confidence_score": 0.97
+  },
+  {
+    "source_control_id": "HIPAA-164.308(a)(5)",
+    "target_control_id": "ISO-A.8.5",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "Secure authentication, password safeguarding, and MFA align directly.",
+    "confidence_score": 0.95
+  },
+  {
+    "source_control_id": "HIPAA-164.308(a)(6)",
+    "target_control_id": "ISO-A.5.24",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "Security incident response planning and breach escalation procedures align directly.",
+    "confidence_score": 0.96
+  },
+  {
+    "source_control_id": "HIPAA-164.308(a)(7)",
+    "target_control_id": "ISO-A.5.30",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "Retrievable exact copies of ePHI map directly to ISO information backup controls.",
+    "confidence_score": 0.98
+  },
+  {
+    "source_control_id": "HIPAA-164.308(b)(1)",
+    "target_control_id": "ISO-A.5.19",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "HIPAA Business Associate Agreements (BAA) map directly to ISO supplier security agreements.",
+    "confidence_score": 0.96
+  },
+  {
+    "source_control_id": "HIPAA-164.308(b)(1)",
+    "target_control_id": "DORA-Art.28",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "Third-party cloud/vendor contractual safeguards and risk assessments align across HIPAA and DORA.",
+    "confidence_score": 0.91
+  },
+  {
+    "source_control_id": "HIPAA-164.312(a)(1)",
+    "target_control_id": "SOC2-CC6.1",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "Unique user IDs and automatic session logoff directly satisfy SOC 2 logical access controls.",
+    "confidence_score": 0.98
+  },
+  {
+    "source_control_id": "HIPAA-164.312(a)(2)(iv)",
+    "target_control_id": "ISO-A.8.24",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "AES-256 encryption of ePHI at rest satisfies ISO cryptographic controls.",
+    "confidence_score": 0.99
+  },
+  {
+    "source_control_id": "HIPAA-164.312(b)",
+    "target_control_id": "ISO-A.8.15",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "HIPAA ePHI audit logging maps directly to ISO 27001 event logging and monitoring.",
+    "confidence_score": 0.98
+  },
+  {
+    "source_control_id": "HIPAA-164.312(e)(1)",
+    "target_control_id": "SOC2-CC6.7",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "TLS 1.3 transmission security for ePHI satisfies SOC 2 data transmission protection.",
+    "confidence_score": 0.98
+  },
+  {
+    "source_control_id": "CAN-PIPEDA-1",
+    "target_control_id": "ISO-A.5.1",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "Both assign executive accountability for information security and privacy governance.",
+    "confidence_score": 0.93
+  },
+  {
+    "source_control_id": "CAN-PIPEDA-7",
+    "target_control_id": "ISO-A.8.24",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "PIPEDA Safeguards Principle 7 aligns directly with ISO encryption and technical safeguards.",
+    "confidence_score": 0.96
+  },
+  {
+    "source_control_id": "CAN-PIPEDA-7",
+    "target_control_id": "HIPAA-164.308(a)(6)",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "PIPEDA RROSH breach notification aligns with HIPAA/GDPR breach response workflows.",
+    "confidence_score": 0.91
+  },
+  {
+    "source_control_id": "CAN-OSFI-B13-1",
+    "target_control_id": "DORA-Art.6",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "Canadian OSFI B-13 board cyber governance mirrors EU DORA ICT governance mandates.",
+    "confidence_score": 0.95
+  },
+  {
+    "source_control_id": "CAN-OSFI-B13-2",
+    "target_control_id": "DORA-Art.28",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "OSFI B-13 third-party/cloud risk management aligns directly with EU DORA Art. 28.",
+    "confidence_score": 0.96
+  },
+  {
+    "source_control_id": "CAN-OSFI-B13-3",
+    "target_control_id": "ISO-A.5.24",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "OSFI B-13 cyber incident response and recovery aligns directly with ISO 27001 A.5.24.",
+    "confidence_score": 0.96
+  },
+  {
+    "source_control_id": "GDPR-Art.5",
+    "target_control_id": "CAN-PIPEDA-1",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "GDPR Art. 5 data minimization and purpose limitation parallel PIPEDA Fair Information Principles.",
+    "confidence_score": 0.9
+  },
+  {
+    "source_control_id": "GDPR-Art.6",
+    "target_control_id": "CCPA-1798.100",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "GDPR Art. 6 lawful basis and transparency align with CCPA Notice at Collection and purpose limits.",
+    "confidence_score": 0.89
+  },
+  {
+    "source_control_id": "GDPR-Art.15-17",
+    "target_control_id": "CCPA-1798.105",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "GDPR Art. 17 right to erasure aligns directly with CCPA 1798.105 consumer right to delete.",
+    "confidence_score": 0.95
+  },
+  {
+    "source_control_id": "GDPR-Art.15-17",
+    "target_control_id": "CCPA-1798.106",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "GDPR Art. 15-16 access and rectification align directly with CCPA 1798.106 right to know/correct.",
+    "confidence_score": 0.95
+  },
+  {
+    "source_control_id": "GDPR-Art.15-17",
+    "target_control_id": "CAN-PIPEDA-8",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "GDPR 30-day DSAR access right matches Canada PIPEDA Principle 8/9 30-day individual access SLA.",
+    "confidence_score": 0.95
+  },
+  {
+    "source_control_id": "GDPR-Art.22",
+    "target_control_id": "EUAI-Art.14",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "GDPR Art. 22 right to human intervention directly supports EU AI Act Art. 14 human oversight mandates.",
+    "confidence_score": 0.95
+  },
+  {
+    "source_control_id": "GDPR-Art.22",
+    "target_control_id": "CAN-LAW25-12.1",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "GDPR Art. 22 automated decision safeguards mirror Quebec Law 25 Art. 12.1 notice and human review.",
+    "confidence_score": 0.96
+  },
+  {
+    "source_control_id": "GDPR-Art.22",
+    "target_control_id": "CCPA-1798.185",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "GDPR automated profiling controls map directly to CPRA ADMT risk assessment and opt-out rules.",
+    "confidence_score": 0.92
+  },
+  {
+    "source_control_id": "GDPR-Art.25",
+    "target_control_id": "CAN-LAW25-8.1",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "GDPR Art. 25 Privacy by Design & Default aligns directly with Quebec Law 25 Section 9.1 privacy defaults.",
+    "confidence_score": 0.96
+  },
+  {
+    "source_control_id": "GDPR-Art.25",
+    "target_control_id": "ISO-A.8.25",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "GDPR Art. 25 embeds privacy safeguards directly into secure software development lifecycles (ISO A.8.25).",
+    "confidence_score": 0.9
+  },
+  {
+    "source_control_id": "GDPR-Art.28",
+    "target_control_id": "ISO-A.5.19",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "GDPR Art. 28 processor DPA contracts align with ISO 27001 A.5.19 supplier security governance.",
+    "confidence_score": 0.94
+  },
+  {
+    "source_control_id": "GDPR-Art.28",
+    "target_control_id": "DORA-Art.28",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "GDPR Art. 28 DPA sub-processor clauses reinforce EU DORA Art. 28 ICT third-party risk contracts.",
+    "confidence_score": 0.92
+  },
+  {
+    "source_control_id": "GDPR-Art.28",
+    "target_control_id": "HIPAA-164.308(b)(1)",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "EU GDPR Art. 28 Data Processing Agreement mirrors USA HIPAA Business Associate Agreement (BAA) requirements.",
+    "confidence_score": 0.96
+  },
+  {
+    "source_control_id": "GDPR-Art.28",
+    "target_control_id": "CCPA-1798.140",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "GDPR Art. 28 processor binding terms mirror CCPA/CPRA Service Provider contractual restrictions.",
+    "confidence_score": 0.96
+  },
+  {
+    "source_control_id": "GDPR-Art.32",
+    "target_control_id": "ISO-A.8.24",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "GDPR Art. 32 encryption & pseudonymization align directly with ISO 27001 A.8.24 cryptography controls.",
+    "confidence_score": 0.97
+  },
+  {
+    "source_control_id": "GDPR-Art.32",
+    "target_control_id": "ISO-A.8.12",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "GDPR Art. 32 security measures require DLP controls (ISO A.8.12) to block Shadow AI PII leakage.",
+    "confidence_score": 0.93
+  },
+  {
+    "source_control_id": "GDPR-Art.32",
+    "target_control_id": "SOC2-CC6.7",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "GDPR Art. 32 technical safeguards map directly to SOC 2 CC6.7 transmission/storage encryption.",
+    "confidence_score": 0.94
+  },
+  {
+    "source_control_id": "GDPR-Art.32",
+    "target_control_id": "HIPAA-164.312(a)(2)(iv)",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "GDPR Art. 32 encryption safeguards match HIPAA ePHI encryption and integrity controls.",
+    "confidence_score": 0.95
+  },
+  {
+    "source_control_id": "GDPR-Art.32",
+    "target_control_id": "CCPA-1798.150",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "GDPR Art. 32 appropriate security measures map directly to CCPA 1798.150 reasonable security baseline.",
+    "confidence_score": 0.94
+  },
+  {
+    "source_control_id": "GDPR-Art.33",
+    "target_control_id": "ISO-A.5.24",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "GDPR 72h breach reporting relies directly on ISO A.5.24 incident management playbooks.",
+    "confidence_score": 0.95
+  },
+  {
+    "source_control_id": "GDPR-Art.33",
+    "target_control_id": "DORA-Art.19",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "GDPR 72h supervisory breach notification complements EU DORA Art. 19 stricter 24h ICT incident reporting.",
+    "confidence_score": 0.94
+  },
+  {
+    "source_control_id": "GDPR-Art.33",
+    "target_control_id": "NIS2-Art.23",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "GDPR 72h personal data breach reports run in parallel with NIS 2 Art. 23 24h CSIRT early warnings.",
+    "confidence_score": 0.94
+  },
+  {
+    "source_control_id": "GDPR-Art.33",
+    "target_control_id": "CAN-LAW25-3.5",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "GDPR Art. 33 breach register/DPA notice aligns with Quebec Law 25 serious-injury CAI breach reporting.",
+    "confidence_score": 0.94
+  },
+  {
+    "source_control_id": "GDPR-Art.35",
+    "target_control_id": "CAN-LAW25-3.3",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "GDPR Art. 35 DPIA mirrors Quebec Law 25 mandatory Privacy Impact Assessment (EFVP).",
+    "confidence_score": 0.96
+  },
+  {
+    "source_control_id": "GDPR-Art.37",
+    "target_control_id": "CAN-PIPEDA-1",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "GDPR Art. 37 DPO accountability mirrors PIPEDA Principle 1 Privacy Officer designation.",
+    "confidence_score": 0.95
+  },
+  {
+    "source_control_id": "GDPR-Art.37",
+    "target_control_id": "CAN-LAW25-3.1",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "GDPR Art. 37 DPO designation mirrors Quebec Law 25 Art. 3.1 mandatory Privacy Officer role.",
+    "confidence_score": 0.96
+  },
+  {
+    "source_control_id": "GDPR-Art.44-46",
+    "target_control_id": "CAN-LAW25-17",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "GDPR Chapter V Transfer Impact Assessments / SCCs parallel Quebec Law 25 Sec. 17 cross-border PIAs.",
+    "confidence_score": 0.95
+  },
+  {
+    "source_control_id": "EUAI-Art.4",
+    "target_control_id": "ISO-A.6.3",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "EU AI Act Art. 4 AI literacy training extends ISO 27001 A.6.3 security awareness programs.",
+    "confidence_score": 0.94
+  },
+  {
+    "source_control_id": "EUAI-Art.4",
+    "target_control_id": "NIST-PR.AT-01",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "EU AI Act AI literacy directly aligns with NIST CSF PR.AT-01 workforce awareness & training.",
+    "confidence_score": 0.93
+  },
+  {
+    "source_control_id": "EUAI-Art.4",
+    "target_control_id": "NIST-AI-GOV-1",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "EU AI Act AI literacy enforces NIST AI RMF GOVERN 1 organizational policies and AI usage boundaries.",
+    "confidence_score": 0.93
+  },
+  {
+    "source_control_id": "EUAI-Art.6",
+    "target_control_id": "NIST-AI-MAP-1",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "EU AI Act Annex III risk tiering mirrors NIST AI RMF MAP 1 AI system inventory and context mapping.",
+    "confidence_score": 0.95
+  },
+  {
+    "source_control_id": "EUAI-Art.9",
+    "target_control_id": "ISO-A.5.1",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "EU AI Act Art. 9 continuous AI risk system aligns with ISO/ISMS risk governance and board oversight.",
+    "confidence_score": 0.89
+  },
+  {
+    "source_control_id": "EUAI-Art.9",
+    "target_control_id": "NIST-GV.RM-01",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "EU AI Act AI risk governance nests directly into NIST CSF 2.0 GV.RM-01 enterprise risk strategy.",
+    "confidence_score": 0.92
+  },
+  {
+    "source_control_id": "EUAI-Art.9",
+    "target_control_id": "NIST-AI-GOV-1",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "EU AI Act Art. 9 AI Risk Management System parallels NIST AI RMF GOVERN 1 continuous risk governance.",
+    "confidence_score": 0.95
+  },
+  {
+    "source_control_id": "EUAI-Art.9",
+    "target_control_id": "CAN-OSFI-E23-1",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "EU AI Act continuous risk lifecycle aligns directly with Canadian OSFI E-23 AI/model risk governance.",
+    "confidence_score": 0.95
+  },
+  {
+    "source_control_id": "EUAI-Art.10",
+    "target_control_id": "ISO-A.8.12",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "EU AI Act Art. 10 data governance requires DLP controls (ISO A.8.12) to block unauthorized PII/IBAN ingestion.",
+    "confidence_score": 0.93
+  },
+  {
+    "source_control_id": "EUAI-Art.10",
+    "target_control_id": "GDPR-Art.5",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "EU AI Act training data governance enforces GDPR Art. 5 minimization, quality, and lawful PII boundaries.",
+    "confidence_score": 0.94
+  },
+  {
+    "source_control_id": "EUAI-Art.10",
+    "target_control_id": "NIST-AI-MEA-2",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "EU AI Act dataset bias and PII checks map directly to NIST AI RMF MEASURE 2 evaluation controls.",
+    "confidence_score": 0.94
+  },
+  {
+    "source_control_id": "EUAI-Art.12",
+    "target_control_id": "ISO-A.8.15",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "EU AI Act Art. 12 automatic event logging aligns directly with ISO 27001 A.8.15 logging requirements.",
+    "confidence_score": 0.96
+  },
+  {
+    "source_control_id": "EUAI-Art.12",
+    "target_control_id": "SOC2-CC7.2",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "AI lifecycle telemetry and audit logging satisfy SOC 2 CC7.2 system anomaly monitoring.",
+    "confidence_score": 0.91
+  },
+  {
+    "source_control_id": "EUAI-Art.14",
+    "target_control_id": "NIST-AI-MAN-1",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "EU AI Act Art. 14 human oversight and kill-switch match NIST AI RMF MANAGE 1 human-in-the-loop controls.",
+    "confidence_score": 0.95
+  },
+  {
+    "source_control_id": "EUAI-Art.15",
+    "target_control_id": "NIST-AI-MEA-3",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "EU AI Act prompt injection & robustness security aligns with NIST AI RMF MEASURE 3 continuous monitoring.",
+    "confidence_score": 0.95
+  },
+  {
+    "source_control_id": "EUAI-Art.26",
+    "target_control_id": "GDPR-Art.35",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "EU AI Act Art. 26 Fundamental Rights Impact Assessment (FRIA) pairs directly with GDPR Art. 35 DPIA.",
+    "confidence_score": 0.94
+  },
+  {
+    "source_control_id": "EUAI-Art.26",
+    "target_control_id": "NIST-AI-MAP-1",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "EU AI Act deployer Shadow AI governance & inventory aligns with NIST AI RMF MAP 1 AI system tracking.",
+    "confidence_score": 0.93
+  },
+  {
+    "source_control_id": "EUAI-Art.50",
+    "target_control_id": "CAN-AI-CODE-1",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "EU AI Act Art. 50 GenAI chatbot and synthetic disclosure aligns with Canada Voluntary GenAI Code transparency.",
+    "confidence_score": 0.95
+  },
+  {
+    "source_control_id": "NIS2-Art.20",
+    "target_control_id": "DORA-Art.6",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "NIS 2 management body accountability parallels EU DORA management ICT risk governance duties.",
+    "confidence_score": 0.94
+  },
+  {
+    "source_control_id": "NIS2-Art.20",
+    "target_control_id": "SOC2-CC1.1",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "NIS 2 executive cyber oversight aligns with SOC 2 CC1.1 tone-at-the-top control environment.",
+    "confidence_score": 0.9
+  },
+  {
+    "source_control_id": "NIS2-Art.21(a)",
+    "target_control_id": "ISO-A.5.1",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "NIS 2 risk analysis and security policies align directly with ISO 27001 A.5.1 InfoSec policies.",
+    "confidence_score": 0.96
+  },
+  {
+    "source_control_id": "NIS2-Art.21(b)",
+    "target_control_id": "ISO-A.5.24",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "NIS 2 incident handling matches ISO 27001 A.5.24 incident management planning and response.",
+    "confidence_score": 0.96
+  },
+  {
+    "source_control_id": "NIS2-Art.21(c)",
+    "target_control_id": "ISO-A.5.30",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "NIS 2 business continuity & backup recovery aligns directly with ISO A.5.30 ICT readiness for BC.",
+    "confidence_score": 0.96
+  },
+  {
+    "source_control_id": "NIS2-Art.21(c)",
+    "target_control_id": "DORA-Art.11",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "NIS 2 backup and disaster recovery controls map directly to EU DORA Art. 11 response & recovery.",
+    "confidence_score": 0.95
+  },
+  {
+    "source_control_id": "NIS2-Art.21(d)",
+    "target_control_id": "ISO-A.5.19",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "NIS 2 supply chain security aligns directly with ISO 27001 A.5.19 supplier security relationships.",
+    "confidence_score": 0.96
+  },
+  {
+    "source_control_id": "NIS2-Art.21(d)",
+    "target_control_id": "DORA-Art.28",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "NIS 2 direct supplier security aligns with EU DORA Art. 28 ICT third-party risk management.",
+    "confidence_score": 0.95
+  },
+  {
+    "source_control_id": "NIS2-Art.21(h)",
+    "target_control_id": "ISO-A.8.24",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "NIS 2 cryptography & encryption policy mirrors ISO 27001 A.8.24 use of cryptography.",
+    "confidence_score": 0.97
+  },
+  {
+    "source_control_id": "NIS2-Art.21(j)",
+    "target_control_id": "ISO-A.8.5",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "NIS 2 mandatory MFA & secured communications align directly with ISO A.8.5 secure authentication.",
+    "confidence_score": 0.96
+  },
+  {
+    "source_control_id": "NIS2-Art.23",
+    "target_control_id": "DORA-Art.19",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "NIS 2 24h early warning / 72h report closely mirrors EU DORA Art. 19 tiered ICT incident reporting.",
+    "confidence_score": 0.96
+  },
+  {
+    "source_control_id": "NIS2-Art.23",
+    "target_control_id": "NIST-RS.CO-02",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "NIS 2 24h CSIRT notification aligns with NIST CSF 2.0 RS.CO-02 regulatory stakeholder reporting.",
+    "confidence_score": 0.94
+  },
+  {
+    "source_control_id": "NIST-AI-GOV-6",
+    "target_control_id": "ISO-A.5.19",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "NIST AI RMF GOVERN 6 third-party model vetting extends ISO A.5.19 supplier risk assessment.",
+    "confidence_score": 0.94
+  },
+  {
+    "source_control_id": "NIST-AI-GOV-6",
+    "target_control_id": "NIST-GV.SC-04",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "Third-party LLM API due diligence maps directly to NIST CSF 2.0 GV.SC-04 supplier prioritization.",
+    "confidence_score": 0.95
+  },
+  {
+    "source_control_id": "NIST-AI-MAP-3",
+    "target_control_id": "EUAI-Art.9",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "NIST AI RMF MAP 3 impact scoring informs EU AI Act Art. 9 continuous risk assessment.",
+    "confidence_score": 0.92
+  },
+  {
+    "source_control_id": "NIST-AI-MEA-2",
+    "target_control_id": "CAN-OSFI-E23-1",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "NIST AI RMF pre-release red-teaming/bias testing aligns with OSFI E-23 independent model validation.",
+    "confidence_score": 0.94
+  },
+  {
+    "source_control_id": "NIST-AI-MAN-4",
+    "target_control_id": "ISO-A.5.24",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "NIST AI RMF post-deployment AI incident containment extends ISO A.5.24 incident response plans.",
+    "confidence_score": 0.92
+  },
+  {
+    "source_control_id": "NIST-AI-MAN-4",
+    "target_control_id": "DORA-Art.19",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "Severe AI data leakage or outage triggers DORA Art. 19 / GDPR Art. 33 incident escalation.",
+    "confidence_score": 0.9
+  },
+  {
+    "source_control_id": "CCPA-1798.100",
+    "target_control_id": "GDPR-Art.5",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "CCPA Notice & Collection Minimization directly align with GDPR Art. 5 purpose/minimization limits.",
+    "confidence_score": 0.93
+  },
+  {
+    "source_control_id": "CCPA-1798.120",
+    "target_control_id": "GDPR-Art.6",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "CCPA opt-out / GPC signals enforce consumer choice parallel to GDPR Art. 6 lawful consent controls.",
+    "confidence_score": 0.88
+  },
+  {
+    "source_control_id": "CCPA-1798.121",
+    "target_control_id": "GDPR-Art.32",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "Limiting Sensitive Personal Information reduces breach blast radius alongside GDPR Art. 32 protections.",
+    "confidence_score": 0.89
+  },
+  {
+    "source_control_id": "CCPA-1798.140",
+    "target_control_id": "SOC2-CC9.2",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "CPRA Service Provider contract checks align with SOC 2 CC9.2 vendor risk management.",
+    "confidence_score": 0.94
+  },
+  {
+    "source_control_id": "CCPA-1798.150",
+    "target_control_id": "ISO-A.8.24",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "CCPA 1798.150 reasonable security prevents statutory breach penalties via encryption & access control.",
+    "confidence_score": 0.93
+  },
+  {
+    "source_control_id": "CCPA-1798.150",
+    "target_control_id": "NIST-PR.DS-01",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "CCPA reasonable data-at-rest protection aligns with NIST CSF PR.DS-01 data security.",
+    "confidence_score": 0.94
+  },
+  {
+    "source_control_id": "CCPA-1798.185",
+    "target_control_id": "SOC2-CC3.2",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "CPRA annual cybersecurity audit & risk assessment mirror SOC 2 CC3.2 structured risk evaluation.",
+    "confidence_score": 0.91
+  },
+  {
+    "source_control_id": "PCI-Req.1",
+    "target_control_id": "ISO-A.8.20",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "PCI DSS Req 1 CDE network segmentation aligns directly with ISO 27001 A.8.20 network security.",
+    "confidence_score": 0.97
+  },
+  {
+    "source_control_id": "PCI-Req.1",
+    "target_control_id": "SOC2-CC6.6",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "PCI DSS firewall/VPC boundaries satisfy SOC 2 CC6.6 external network threat boundary protection.",
+    "confidence_score": 0.95
+  },
+  {
+    "source_control_id": "PCI-Req.3",
+    "target_control_id": "ISO-A.8.24",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "PCI DSS Req 3 PAN masking & AES-256 encryption map directly to ISO 27001 A.8.24 cryptography.",
+    "confidence_score": 0.97
+  },
+  {
+    "source_control_id": "PCI-Req.3",
+    "target_control_id": "GDPR-Art.32",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "PCI DSS Req 3 stored account encryption satisfies GDPR Art. 32 technical security safeguards.",
+    "confidence_score": 0.95
+  },
+  {
+    "source_control_id": "PCI-Req.4",
+    "target_control_id": "NIST-PR.DS-02",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "PCI DSS Req 4 TLS 1.2/1.3 encryption in transit aligns directly with NIST CSF PR.DS-02.",
+    "confidence_score": 0.97
+  },
+  {
+    "source_control_id": "PCI-Req.7",
+    "target_control_id": "ISO-A.5.15",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "PCI DSS Req 7 strict need-to-know RBAC aligns directly with ISO A.5.15 access control.",
+    "confidence_score": 0.97
+  },
+  {
+    "source_control_id": "PCI-Req.7",
+    "target_control_id": "SOC2-CC6.3",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "PCI DSS Req 7 bans wildcard admin roles and matches SOC 2 CC6.3 least-privilege authorization.",
+    "confidence_score": 0.97
+  },
+  {
+    "source_control_id": "PCI-Req.8",
+    "target_control_id": "ISO-A.8.5",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "PCI DSS Req 8 phishing-resistant MFA aligns directly with ISO A.8.5 secure authentication.",
+    "confidence_score": 0.97
+  },
+  {
+    "source_control_id": "PCI-Req.8",
+    "target_control_id": "NIS2-Art.21(j)",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "PCI DSS Req 8 mandatory MFA mirrors EU NIS 2 Art. 21(j) authentication requirements.",
+    "confidence_score": 0.95
+  },
+  {
+    "source_control_id": "PCI-Req.10",
+    "target_control_id": "ISO-A.8.15",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "PCI DSS Req 10 12-month immutable audit trails match ISO 27001 A.8.15 logging.",
+    "confidence_score": 0.97
+  },
+  {
+    "source_control_id": "PCI-Req.11",
+    "target_control_id": "ISO-A.8.8",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "PCI DSS Req 11 ASV scans & pentesting satisfy ISO A.8.8 technical vulnerability management.",
+    "confidence_score": 0.96
+  },
+  {
+    "source_control_id": "PCI-Req.11",
+    "target_control_id": "DORA-Art.24",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "PCI DSS Req 11 vulnerability & pentest cadence aligns with EU DORA Art. 24 digital resilience testing.",
+    "confidence_score": 0.94
+  },
+  {
+    "source_control_id": "PCI-Req.12",
+    "target_control_id": "ISO-A.5.19",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "PCI DSS Req 12 TPSP matrix aligns directly with ISO 27001 A.5.19 supplier security oversight.",
+    "confidence_score": 0.93
+  },
+  {
+    "source_control_id": "CAN-LAW25-3.1",
+    "target_control_id": "CAN-PIPEDA-1",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "Quebec Law 25 designated Privacy Officer mirrors federal PIPEDA Accountability Principle 1.",
+    "confidence_score": 0.97
+  },
+  {
+    "source_control_id": "CAN-LAW25-3.3",
+    "target_control_id": "HIPAA-164.308(a)(1)",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "Law 25 mandatory PIA/EFVP parallels structured risk analysis required under HIPAA & GDPR Art. 35.",
+    "confidence_score": 0.89
+  },
+  {
+    "source_control_id": "CAN-LAW25-3.5",
+    "target_control_id": "CAN-PIPEDA-7",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "Quebec Law 25 confidentiality incident register & CAI notice complement PIPEDA RROSH reporting.",
+    "confidence_score": 0.96
+  },
+  {
+    "source_control_id": "CAN-LAW25-3.5",
+    "target_control_id": "CAN-OSFI-B13-3",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "Law 25 breach register integrates cleanly into OSFI B-13 cyber incident response playbooks.",
+    "confidence_score": 0.91
+  },
+  {
+    "source_control_id": "CAN-LAW25-12.1",
+    "target_control_id": "CAN-AI-CODE-1",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "Law 25 automated decision notice & human review reinforce Canada GenAI Code transparency/accountability.",
+    "confidence_score": 0.92
+  },
+  {
+    "source_control_id": "CAN-LAW25-17",
+    "target_control_id": "CAN-OSFI-B13-2",
+    "mapping_type": "STRONG_OVERLAP",
+    "rationale": "Law 25 cross-border vendor PIAs reinforce OSFI B-13 third-party cloud oversight.",
+    "confidence_score": 0.91
+  },
+  {
+    "source_control_id": "CAN-OSFI-E23-1",
+    "target_control_id": "CAN-OSFI-B13-2",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "OSFI E-23 model & AI lifecycle governance pairs directly with OSFI B-13 third-party/AI oversight.",
+    "confidence_score": 0.96
+  },
+  {
+    "source_control_id": "CAN-OSFI-E23-1",
+    "target_control_id": "NIST-AI-MAN-1",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "Canada OSFI E-23 model risk validation & monitoring match NIST AI RMF MANAGE 1 lifecycle controls.",
+    "confidence_score": 0.94
+  },
+  {
+    "source_control_id": "CAN-AI-CODE-1",
+    "target_control_id": "NIST-AI-GOV-1",
+    "mapping_type": "EXACT_EQUIVALENT",
+    "rationale": "Canada Voluntary GenAI Code governance matches NIST AI RMF GOVERN 1 & GenAI Profile commitments.",
+    "confidence_score": 0.94
   }
 ]

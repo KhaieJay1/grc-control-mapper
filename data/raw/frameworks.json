@@ -1,0 +1,106 @@
+[
+  {
+    "framework_id": "CANADA_LAW25_AI",
+    "name": "Canada Quebec Law 25, OSFI E-23 & GenAI Code",
+    "version": "2024-2025",
+    "description": "Quebec Act Respecting the Protection of Personal Information in the Private Sector (Law 25), OSFI Guideline E-23 Model Risk Management, and Canada Voluntary GenAI Code.",
+    "authority": "CAI Quebec / OSFI / ISED Canada",
+    "controls_file": "canada_law25_osfi_e23.json"
+  },
+  {
+    "framework_id": "CANADA_PIPEDA_OSFI",
+    "name": "Canada PIPEDA & OSFI B-13",
+    "version": "2024",
+    "description": "Canadian federal private-sector privacy law (PIPEDA 10 Fair Information Principles) and OSFI Guideline B-13 Technology & Cyber Risk Management for financial institutions.",
+    "authority": "Office of the Privacy Commissioner of Canada (OPC) / OSFI",
+    "controls_file": "canada_pipeda_osfi_b13.json"
+  },
+  {
+    "framework_id": "DORA",
+    "name": "Digital Operational Resilience Act (EU 2022/2554)",
+    "version": "2022/2554",
+    "description": "European Union regulation on digital operational resilience for the financial sector.",
+    "authority": "European Parliament and Council of the European Union",
+    "controls_file": "dora_eu_2022_2554.json"
+  },
+  {
+    "framework_id": "EU_AI_ACT",
+    "name": "EU AI Act (Regulation 2024/1689)",
+    "version": "2024/1689",
+    "description": "European Union Artificial Intelligence Act governing prohibited AI practices, AI literacy, high-risk AI controls, data governance, human oversight, and GenAI transparency.",
+    "authority": "European AI Office & National Market Surveillance Authorities",
+    "controls_file": "eu_ai_act_2024_1689.json"
+  },
+  {
+    "framework_id": "EU_NIS2",
+    "name": "EU NIS 2 Directive (EU 2022/2555)",
+    "version": "2022/2555",
+    "description": "EU Network and Information Security Directive 2 requiring board cyber accountability, supply chain risk controls, encryption, MFA, and 24h CSIRT breach reporting.",
+    "authority": "ENISA & EU Member State CSIRTs",
+    "controls_file": "eu_nis2_directive.json"
+  },
+  {
+    "framework_id": "GDPR",
+    "name": "EU GDPR (Regulation 2016/679)",
+    "version": "2016/679",
+    "description": "European Union General Data Protection Regulation governing lawful personal data processing, data subject rights, DPIAs, security safeguards, and 72-hour breach notice.",
+    "authority": "EU Data Protection Board (EDPB) & National DPAs",
+    "controls_file": "gdpr_eu_2016_679.json"
+  },
+  {
+    "framework_id": "HIPAA",
+    "name": "HIPAA Security Rule (45 CFR Part 164)",
+    "version": "2013-Omnibus",
+    "description": "U.S. Federal Administrative, Physical, and Technical Safeguards for Electronic Protected Health Information (ePHI).",
+    "authority": "U.S. Department of Health and Human Services (HHS OCR)",
+    "controls_file": "hipaa_security_rule.json"
+  },
+  {
+    "framework_id": "ISO27001",
+    "name": "ISO/IEC 27001:2022",
+    "version": "2022",
+    "description": "International standard for Information Security Management Systems (ISMS) Annex A security controls.",
+    "authority": "International Organization for Standardization (ISO) / IEC",
+    "controls_file": "iso27001_2022.json"
+  },
+  {
+    "framework_id": "NIST_CSF_V2",
+    "name": "NIST Cybersecurity Framework 2.0",
+    "version": "2.0",
+    "description": "National Institute of Standards and Technology Cybersecurity Framework across 6 core functions.",
+    "authority": "NIST (U.S. Department of Commerce)",
+    "controls_file": "nist_csf_v2.json"
+  },
+  {
+    "framework_id": "PCI_DSS_V4",
+    "name": "PCI DSS v4.0.1 (Payment Card Industry)",
+    "version": "4.0.1",
+    "description": "Payment Card Industry Data Security Standard v4.0.1 protecting stored and transmitted account data, network segmentation, MFA, logging, and ASV/pentest checks.",
+    "authority": "PCI Security Standards Council",
+    "controls_file": "pci_dss_v4.json"
+  },
+  {
+    "framework_id": "SOC2_TSC",
+    "name": "AICPA SOC 2 Type II Trust Services Criteria",
+    "version": "2022",
+    "description": "AICPA criteria for evaluating internal controls related to Security, Availability, and Confidentiality.",
+    "authority": "American Institute of Certified Public Accountants (AICPA)",
+    "controls_file": "soc2_tsc_2022.json"
+  },
+  {
+    "framework_id": "US_CCPA_CPRA",
+    "name": "USA CCPA / CPRA (California & US State Privacy)",
+    "version": "2023-CPRA",
+    "description": "California Consumer Privacy Act as amended by CPRA covering consumer privacy rights, Global Privacy Control opt-outs, sensitive data limits, vendor contracts, and ADMT audits.",
+    "authority": "California Privacy Protection Agency (CPPA) & State AGs",
+    "controls_file": "us_ccpa_cpra.json"
+  },
+  {
+    "framework_id": "US_NIST_AI_RMF",
+    "name": "USA NIST AI RMF 1.0 & GenAI Profile",
+    "version": "1.0 / 600-1",
+    "description": "US National Institute of Standards and Technology AI Risk Management Framework (GOVERN, MAP, MEASURE, MANAGE) and Generative AI Profile (NIST AI 600-1).",
+    "authority": "National Institute of Standards and Technology (NIST)",
+    "controls_file": "us_nist_ai_rmf.json"
+  }
+]

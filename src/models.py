@@ -4,6 +4,7 @@ from pydantic import BaseModel, Field
 
 class MappingType(str, Enum):
     EXACT_EQUIVALENT = "EXACT_EQUIVALENT"
+    STRONG_OVERLAP = "STRONG_OVERLAP"
     SUBSUMES = "SUBSUMES"
     PARTIAL_OVERLAP = "PARTIAL_OVERLAP"
     RELATED = "RELATED"

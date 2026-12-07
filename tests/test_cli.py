@@ -19,9 +19,9 @@ def run_cli(*args):
 def test_cli_stats():
     res = run_cli("stats")
     assert res.returncode == 0
-    assert "Total Frameworks: 4" in res.stdout
-    assert "Total Controls:   71" in res.stdout
-    assert "Total Cross-Walk Mappings: 44" in res.stdout
+    assert "Total Frameworks: 13" in res.stdout
+    assert "Total Controls:   154" in res.stdout
+    assert "Total Cross-Walk Mappings: 155" in res.stdout
 
 def test_cli_frameworks():
     res = run_cli("frameworks")

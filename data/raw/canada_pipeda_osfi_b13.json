@@ -1,0 +1,50 @@
+[
+  {
+    "control_id": "CAN-OSFI-B13-1",
+    "framework_id": "CANADA_PIPEDA_OSFI",
+    "category": "Governance & Risk",
+    "title": "OSFI B-13 Technology & Cyber Risk Governance",
+    "description": "Federally regulated financial institutions (FRFIs) must maintain clear accountability, risk appetite, and board oversight for technology and cyber risks.",
+    "guidance": "Board-level Risk Register, KRI reporting, and technology risk framework."
+  },
+  {
+    "control_id": "CAN-OSFI-B13-2",
+    "framework_id": "CANADA_PIPEDA_OSFI",
+    "category": "Third-Party & AI",
+    "title": "OSFI B-13 Third-Party / Cloud & AI Oversight",
+    "description": "Institutions must assess, monitor, and manage risks from third-party technology providers, cloud concentration, and emerging AI/data analytics models.",
+    "guidance": "TPRM vendor register, cloud exit plans, and AI model governance controls."
+  },
+  {
+    "control_id": "CAN-OSFI-B13-3",
+    "framework_id": "CANADA_PIPEDA_OSFI",
+    "category": "Cyber Resilience",
+    "title": "OSFI B-13 Cyber Incident Detection, Response & Recovery",
+    "description": "Maintain continuous monitoring, immutable backups, and tested incident response playbooks with timely regulatory notification to OSFI.",
+    "guidance": "SIEM logging, tested Disaster Recovery backups, and OSFI incident reporting runbook."
+  },
+  {
+    "control_id": "CAN-PIPEDA-1",
+    "framework_id": "CANADA_PIPEDA_OSFI",
+    "category": "Privacy Governance",
+    "title": "Accountability & Designated Privacy Officer",
+    "description": "An organization is responsible for personal information under its control and shall designate an individual(s) accountable for PIPEDA compliance.",
+    "guidance": "Named Privacy Officer, documented privacy governance policy, and third-party processor accountability."
+  },
+  {
+    "control_id": "CAN-PIPEDA-7",
+    "framework_id": "CANADA_PIPEDA_OSFI",
+    "category": "Safeguards",
+    "title": "Security Safeguards & Breach Reporting (OPC)",
+    "description": "Personal information shall be protected by security safeguards appropriate to the sensitivity of the information; breaches posing a real risk of significant harm (RROSH) must be reported to the OPC and affected individuals.",
+    "guidance": "Encryption (AES-256/TLS 1.3), RBAC/MFA, and RROSH breach log & OPC notification procedure."
+  },
+  {
+    "control_id": "CAN-PIPEDA-8",
+    "framework_id": "CANADA_PIPEDA_OSFI",
+    "category": "Individual Access",
+    "title": "Openness & Individual Access Rights",
+    "description": "Upon request, an individual shall be informed of the existence, use, and disclosure of their personal information and be given access within 30 days.",
+    "guidance": "DSAR intake workflow with 30-day SLA tracking."
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "control_id": "CAN-AI-CODE-1",
+    "framework_id": "CANADA_LAW25_AI",
+    "category": "GenAI Code",
+    "title": "Canada Voluntary GenAI Code: Accountability, Safety, Fairness & Transparency",
+    "description": "Signatories developing or managing generative AI commit to accountability frameworks, adversarial safety testing, bias mitigation, human oversight, and clear AI content disclosure.",
+    "guidance": "GenAI Code adherence matrix covering watermarking/disclosure, red-teaming logs, and AI Acceptable Use Policy."
+  },
+  {
+    "control_id": "CAN-LAW25-12.1",
+    "framework_id": "CANADA_LAW25_AI",
+    "category": "Automated Decisions",
+    "title": "Quebec Law 25: Automated Decision-Making Notice & Human Review",
+    "description": "Inform individuals whenever personal information is used to render a decision based exclusively on automated processing and provide rights to explanation and human review.",
+    "guidance": "In-app automated decision notice, logic summary, and human appeal SLA procedure."
+  },
+  {
+    "control_id": "CAN-LAW25-17",
+    "framework_id": "CANADA_LAW25_AI",
+    "category": "Cross-Border PIA",
+    "title": "Quebec Law 25: Cross-Border Transfer PIA & Written Processor Safeguards",
+    "description": "Complete a PIA evaluating foreign legal protections before transferring personal information outside Quebec, supported by a written agreement binding the recipient to equivalent safeguards.",
+    "guidance": "Outside-Quebec transfer PIA assessment and executed cloud/vendor data protection addenda."
+  },
+  {
+    "control_id": "CAN-LAW25-3.1",
+    "framework_id": "CANADA_LAW25_AI",
+    "category": "Privacy Governance",
+    "title": "Quebec Law 25: Designated Privacy Officer & Governance Framework",
+    "description": "Designate a Privacy Officer (defaulting to CEO unless delegated in writing), publish their title and contact online, and establish written privacy governance policies.",
+    "guidance": "Published Privacy Policy displaying Privacy Officer contact details and documented governance framework."
+  },
+  {
+    "control_id": "CAN-LAW25-3.3",
+    "framework_id": "CANADA_LAW25_AI",
+    "category": "Privacy Impact (PIA)",
+    "title": "Quebec Law 25: Mandatory Privacy Impact Assessment (PIA / EFVP)",
+    "description": "Conduct a written Privacy Impact Assessment (EFVP) before acquiring, developing, or overhauling any information system, electronic service delivery, or AI project involving personal info.",
+    "guidance": "Completed Law 25 PIA / EFVP dossiers signed off by the Privacy Officer prior to system launch."
+  },
+  {
+    "control_id": "CAN-LAW25-3.5",
+    "framework_id": "CANADA_LAW25_AI",
+    "category": "Breach Register",
+    "title": "Quebec Law 25: Confidentiality Incident Register & CAI Breach Notification",
+    "description": "Maintain a mandatory Confidentiality Incident Register for 5 years and promptly notify both the Commission d'acces a l'information (CAI) and affected individuals upon risk of serious injury.",
+    "guidance": "Confidentiality Incident Register log and CAI serious-injury notification runbook."
+  },
+  {
+    "control_id": "CAN-LAW25-8.1",
+    "framework_id": "CANADA_LAW25_AI",
+    "category": "Privacy by Default",
+    "title": "Quebec Law 25: Privacy by Default & Express Consent for Sensitive Data",
+    "description": "Ensure technological products offering personal info collection default to the highest confidentiality settings without user intervention, and capture express consent for sensitive/biometric data.",
+    "guidance": "Product privacy-by-default QA screenshots (non-essential profiling off by default) and consent logs."
+  },
+  {
+    "control_id": "CAN-OSFI-E23-1",
+    "framework_id": "CANADA_LAW25_AI",
+    "category": "Model & AI Risk",
+    "title": "Canada OSFI Guideline E-23: AI & Model Risk Management Lifecycle",
+    "description": "Manage risks across all quantitative, statistical, and AI/ML models through enterprise model inventory, materiality tiering, independent validation, and ongoing drift oversight.",
+    "guidance": "Model Risk Inventory, independent model validation sign-off, and AI fallback/override controls."
+  }
+]

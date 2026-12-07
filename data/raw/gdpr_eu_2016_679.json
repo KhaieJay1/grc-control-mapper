@@ -1,0 +1,98 @@
+[
+  {
+    "control_id": "GDPR-Art.15-17",
+    "framework_id": "GDPR",
+    "category": "Data Subject Rights",
+    "title": "Data Subject Rights: Access (DSAR) & Right to Erasure",
+    "description": "Organizations must honor Data Subject Access Requests (Art. 15), rectification (Art. 16), and deletion/right to be forgotten (Art. 17) within 1 calendar month without undue delay.",
+    "guidance": "Verified DSAR intake portal, 30-day SLA tracking log, and database deletion/anonymization runbook."
+  },
+  {
+    "control_id": "GDPR-Art.22",
+    "framework_id": "GDPR",
+    "category": "Automated Decisions",
+    "title": "Automated Decision-Making & Profiling Safeguards",
+    "description": "Data subjects have the right not to be subject to purely automated decisions producing legal or similarly significant effects unless explicit safeguards and human review exist.",
+    "guidance": "Inventory of automated scoring/AI decisions, human-review appeal workflow, and plain-English logic explanation."
+  },
+  {
+    "control_id": "GDPR-Art.25",
+    "framework_id": "GDPR",
+    "category": "Privacy Engineering",
+    "title": "Data Protection by Design and by Default",
+    "description": "Systems and AI pipelines must embed pseudonymization, data minimization, and privacy-protective default settings from architecture design through production operation.",
+    "guidance": "SDLC privacy checklist, pseudonymized staging datasets, and opt-in default UI settings."
+  },
+  {
+    "control_id": "GDPR-Art.28",
+    "framework_id": "GDPR",
+    "category": "Vendor Contracts",
+    "title": "Data Processor Contracts & Mandatory DPA Clauses",
+    "description": "Controllers may only engage processors offering sufficient security guarantees under a binding Data Processing Agreement (DPA) covering sub-processors and breach assistance.",
+    "guidance": "Signed DPAs with sub-processor lists across all cloud, SaaS, KYC, and enterprise AI vendors."
+  },
+  {
+    "control_id": "GDPR-Art.30",
+    "framework_id": "GDPR",
+    "category": "Documentation",
+    "title": "Records of Processing Activities (ROPA)",
+    "description": "Maintain an up-to-date written Record of Processing Activities detailing data categories, purposes, recipients, international transfers, retention windows, and security measures.",
+    "guidance": "Current ROPA spreadsheet or GRC catalog reviewed quarterly by Privacy/Legal and Engineering."
+  },
+  {
+    "control_id": "GDPR-Art.32",
+    "framework_id": "GDPR",
+    "category": "Security Safeguards",
+    "title": "Security of Processing: Encryption, Pseudonymization & Resilience",
+    "description": "Implement appropriate technical and organizational safeguards including encryption at rest/transit, confidentiality, integrity, resilience, and regular effectiveness testing.",
+    "guidance": "AES-256 database encryption proof, TLS 1.3 configs, RBAC/MFA policies, DLP rules against Shadow AI, and test reports."
+  },
+  {
+    "control_id": "GDPR-Art.33",
+    "framework_id": "GDPR",
+    "category": "Breach Response",
+    "title": "72-Hour Supervisory Authority Data Breach Notification",
+    "description": "Notify the competent supervisory authority of any personal data breach within 72 hours of awareness unless unlikely to result in a risk to individuals' rights and freedoms.",
+    "guidance": "Incident Classification Playbook, 72-hour regulator reporting template, and internal breach log."
+  },
+  {
+    "control_id": "GDPR-Art.35",
+    "framework_id": "GDPR",
+    "category": "Impact Assessment",
+    "title": "Data Protection Impact Assessment (DPIA)",
+    "description": "Conduct a documented DPIA before launching high-risk processing such as new AI profiling, large-scale financial/health scoring, or systematic monitoring.",
+    "guidance": "Signed DPIA templates completed prior to production release and reviewed by the DPO."
+  },
+  {
+    "control_id": "GDPR-Art.37",
+    "framework_id": "GDPR",
+    "category": "Privacy Governance",
+    "title": "Data Protection Officer (DPO) Designation & Independence",
+    "description": "Appoint a qualified, independent Data Protection Officer (internal or external vDPO) where core activities require large-scale monitoring or sensitive data processing.",
+    "guidance": "Published DPO contact details, DPO appointment letter, and conflict-of-interest independence charter."
+  },
+  {
+    "control_id": "GDPR-Art.44-46",
+    "framework_id": "GDPR",
+    "category": "Cross-Border Transfers",
+    "title": "International Data Transfers, Adequacy & Standard Contractual Clauses (SCCs)",
+    "description": "Personal data transfers outside the EEA require an EU Adequacy Decision (e.g., EU-US DPF or Canada PIPEDA) or executed Standard Contractual Clauses with a Transfer Impact Assessment.",
+    "guidance": "Transfer Impact Assessments (TIAs), signed EU SCC modules, and cloud region hosting documentation."
+  },
+  {
+    "control_id": "GDPR-Art.5",
+    "framework_id": "GDPR",
+    "category": "Data Principles",
+    "title": "Data Processing Principles: Lawfulness, Purpose Limitation & Data Minimization",
+    "description": "Personal data must be processed lawfully, fairly, and transparently, collected for explicit purposes, and strictly limited to what is necessary (data minimization and storage limitation).",
+    "guidance": "Data retention schedule, field-level minimization audit, and Privacy Notice transparency review."
+  },
+  {
+    "control_id": "GDPR-Art.6",
+    "framework_id": "GDPR",
+    "category": "Lawful Basis",
+    "title": "Lawful Basis for Processing Personal Data",
+    "description": "Every processing activity must rely on a documented valid legal basis (consent, contract necessity, legal obligation, vital interests, public task, or balanced legitimate interest).",
+    "guidance": "Lawful basis register mapped to ROPA workflows and Legitimate Interest Assessments (LIAs) where applicable."
+  }
+]
